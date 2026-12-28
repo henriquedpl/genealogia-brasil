@@ -31,6 +31,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 |---|---|
 | Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). Passaportes nos arquivos distritais |
 | Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati) |
+| França: Córsega | [Arquivo da ilha](#frança-registro-civil-da-córsega), registro civil por comuna, grátis e sem cadastro |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar) |
 | Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país) |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
@@ -121,6 +122,21 @@ Quase nada anda na Itália sem o nome do **comune** (município) ou da **frazion
 *Engana* quando o sobrenome veio aportuguesado (`Bianqui` para `Bianchi`, `Rosi` para `Rossi`) ou quando a família informou no Brasil o nome da província ou do porto de embarque (Gênova) no lugar do comune de nascimento.
 
 Escrito por [brunomartinsmv](https://github.com/brunomartinsmv), no [PR 27](https://github.com/jotage0410/genealogia-brasil/pull/27). Em 27/12/2026 ele viu quais endereços abrem. **Ninguém fez ainda uma busca com nome aqui.** Se você fizer, conte o que deu.
+
+### França: registro civil da Córsega
+Serve quando o papel do Brasil diz "natural da França", mas o sobrenome soa italiano. A Córsega é uma ilha francesa de língua próxima do italiano, e muita família de lá parece italiana pelo nome.
+
+1. Descubra a **comuna**. Procure em casamento, óbito e naturalização, também dos irmãos: um deles pode ter casado em outro lugar, com o nome da vila escrito.
+2. Abra os [Archives de Corse](https://archives.isula.corsica/) e clique em **Etat civil**.
+3. Escolha a comuna na lista. A tela traz os livros dela, com os anos.
+4. Comece pela **table décennale**, o índice de dez em dez anos. Depois vá ao **registre des actes** do ano, com nascimentos (*naissances*), casamentos (*mariages*) e óbitos (*décès*).
+5. O livro abre pelo ícone da coluna **Voir le document**. Não abriu? Veja se o navegador bloqueou a janela.
+
+Exemplo inventado: o óbito de Bento Curió diz "natural da França, 80 anos" em 1920. O casamento do irmão dá a comuna. Procure Bento na *table décennale* que cobre 1840 e abra o livro do ano que ela indicar.
+
+*Engana* tomar "França" mais sobrenome italiano por prova: isso é só pista, até um registro dizer a comuna. Os anos mudam de uma comuna para outra.
+
+Em 28/12/2026 a lista de uma comuna abriu sem cadastro e trouxe 15 livros, de 1800 a 1902. **Não conseguimos abrir as páginas de um livro**, talvez por bloqueio de janela. Se você abrir, conte como fez.
 
 ### Alemanha: Renânia do Norte-Vestfália
 Serve quando a busca pelo nome não achou nada. O arquivo estadual tem **duas listas**: a dos livros com foto e a dos livros com índice de nomes. A segunda é menor.
