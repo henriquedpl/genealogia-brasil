@@ -114,6 +114,19 @@ Livro de cartório pode ter, nas últimas imagens, um índice por letra, com o n
 
 **Quando engana:** nem todo livro tem índice. Quem fez pode ter pulado gente, e alguma página pode estar com cadeado. Nome igual não basta: abra o registro. Nome com duas grafias, como Luísa e Luzia, pede ler a letra inteira. Testado em 27/12/2026, em um livro de óbitos de 636 imagens. Dica de [maronpsi-coder](https://github.com/maronpsi-coder), no [PR 52](https://github.com/jotage0410/genealogia-brasil/pull/52).
 
+### O índice no começo do livro
+O índice por letra também pode estar nas primeiras imagens. Vale olhar quando a busca por nome dá zero e você tem o lugar e o ano.
+
+1. Em **Imagens**, escolha o lugar e abra o livro do ano.
+2. Olhe as primeiras 30 imagens em miniatura. Página com uma coluna de nomes e outra de números é índice.
+3. Procure a letra do **primeiro nome**. As letras podem estar fora de ordem, e uma letra pode continuar mais adiante.
+4. O número ao lado pode ser a **página**, e não a imagem nem o registro. Veja em que imagem está a página 1 e calcule: se cada imagem mostra duas páginas, a página 35 fica umas 17 imagens depois.
+5. Abra o registro e confira data e pais.
+
+**Exemplo inventado:** a busca por Rita Curió dá zero. No índice está "Rita Curió, 35". A página 1 está na imagem 28, e o registro dela, na 45.
+
+**Quando engana:** nem todo livro tem índice, e as primeiras imagens podem ter cadeado: pule para a terceira ou quarta. Testado em 28/12/2026, em um livro de nascimentos de 1922 a 1926 de Salvador do Sul, no Rio Grande do Sul (filme 004208938, item 5), com índice nas imagens 3 a 27: a busca por nome não trouxe um registro que o índice mostrou.
+
 ## Porta fechada
 Imagem com cadeado ou aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
