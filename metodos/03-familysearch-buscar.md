@@ -53,6 +53,18 @@ Número baixo não quer dizer que não há livro: ele pode estar indexado só co
 - O índice erra a letra: Q vira G, "Ferreira" vira "Ferrei- Ra", mês abreviado vira outro mês.
 - Abra a ficha de cada pessoa do registro indexado. Profissão e idade só aparecem ali.
 
+## A busca não acha: folheie pela transcrição
+
+Livro com texto completo mostra a transcrição ao lado da imagem, e ela muda junto quando você troca o número da imagem.
+
+1. Abra uma página do livro pela busca, de preferência o batismo de um irmão.
+2. Deixe o painel Transcript aberto e troque o número no campo Image até chegar perto do ano.
+3. Passe uma por uma, procurando só um pedaço do nome.
+4. Achou? Leia na imagem. Texto curto ou embaralhado também pede a imagem.
+5. Anote as imagens que passou.
+
+Serve quando o padre escreveu "ignoram-se os avós", ou quando a máquina leu mal um dos nomes. Cuidado com o nome do padre, que se repete em cada assinatura. Testado em 28/12/2026.
+
 ## Deu zero? Ainda não acabou
 O zero pode ser da busca, e não do livro. Quando você tem motivo para achar que a pessoa está naquele livro, faça nesta ordem:
 
