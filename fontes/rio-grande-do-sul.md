@@ -102,7 +102,8 @@ Para famílias de origem **alemã e pomerana**, grande parte dos registros do s�
 ### Colônia alemã católica: o casamento pode dizer a aldeia
 O assento traz os pais dos noivos. Quando um deles nasceu na Europa, pode trazer também a aldeia e o bispado. Isso dá o que falta para procurar o batismo lá.
 
-1. No FamilySearch, abra a coleção "Brasil, Rio Grande do Sul, Registros da Igreja Católica, 1738-1952" e escolha o lugar, a paróquia e o livro. Três que abriram com conta grátis:
+1. No FamilySearch, abra a coleção "Brasil, Rio Grande do Sul, Registros da Igreja Católica, 1738-1952" e escolha o lugar, a paróquia e o livro. Quatro que abriram com conta grátis:
+   - **São Leopoldo**, Nossa Senhora da Conceição, Matrimônios de novembro de 1836 a agosto de 1855 (122 imagens). **Tem um buraco:** a imagem 3 termina em abril de 1837 e a imagem 4 já é do começo dos anos 1840, com a palavra "Faltam" a lápis na folha. Casamento desse intervalo não aparece ali: não achar não quer dizer que não houve. O batismo dos filhos pode dar os avós. O índice deste livro erra muito os nomes, então confira a margem da imagem (lido em 28/12/2026);
    - **São Leopoldo**, Nossa Senhora da Conceição, Matrimônios de maio de 1854 a setembro de 1873 (213 imagens);
    - **São José do Hortêncio**, São João, Matrimônios de setembro de 1850 a maio de 1876 (164 imagens). Tem casamentos da capela de Bom Princípio;
    - **Harmonia**, São João de Nepomuceno, Matrimônios de abril de 1888 a dezembro de 1923 (112 imagens). Tem casamentos da capela da Linha Bonita.
