@@ -1,6 +1,6 @@
 # Rio Grande do Sul
 
-Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços abertos conferidos via HTTP em 27/12/2026; fontes que pedem login ou atendimento à distância estão marcadas na coluna Controle.
+Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os passo a passo com data de 28/12/2026 (APERS, colonos, casamentos da colônia alemã) e os avisos sobre Campestre e São Francisco dos Casais são de [henriquedpl](https://github.com/henriquedpl). Endereços abertos conferidos via HTTP em 27/12/2026; fontes que pedem login ou atendimento à distância estão marcadas na coluna Controle.
 
 ## Pela internet
 
