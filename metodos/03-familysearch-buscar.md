@@ -223,6 +223,21 @@ Imagem com cadeado ou aviso de acesso limitado se vê num [centro FamilySearch](
 
 O índice aberto da mesma página pode ser usado, marcado como "só índice".
 
+### Livro de óbitos fechado: tente o cartório de notas
+Serve quando o óbito está num livro com cadeado e você quer saber quando a pessoa morreu e quem eram os parentes. O herdeiro que tinha bens longe passava **procuração** no cartório da cidade, e ela costuma dizer o parentesco.
+
+1. Na busca de texto completo, ponha o sobrenome raro e uma palavra de escritura, uma por vez: `+Jatobá +procuração`, `+Jatobá +escriptura`, `+Jatobá +herança`.
+2. Não pule um resultado pelo título. O site chama de "Enslavement Records" livros de notas inteiros, com procurações e vendas de casa de gente livre.
+3. Leia o trecho que aparece embaixo do título. Procure "successão de seu tio", "finado", "herdeiro".
+4. Abra a imagem e leia a folha toda: data, parentesco e quem é o procurador.
+5. Junte as datas: o último papel assinado pela pessoa e o primeiro que fala da herança dela. A morte está entre os dois.
+
+Exemplo inventado: em 1871 Bento Jatobá aluga uma casa. Em 1874 o sobrinho nomeia procurador "para a successão de seu tio Bento Jatobá". Bento morreu entre 1871 e 1874, e o parentesco está provado.
+
+Testado em 28/12/2026 num livro de notas de Camaquã, no Rio Grande do Sul, de 1875 a 1878: os livros de óbito da igreja estavam fechados e a procuração do herdeiro estava aberta.
+
+Engana quando tio e sobrinho têm o mesmo nome: veja qual dos dois está presente no cartório. Dá só o intervalo da morte, não o dia. A busca às vezes responde "Try Your Search Again": isso é erro do site, não é zero.
+
 ### Livro que parece aberto
 Um livro pode abrir só em parte, e a busca não avisa. O zero dele vale só para a parte aberta.
 1. Procure o lugar no **Catálogo**, e não só em Imagens. O Catálogo mostra também livros fechados, mas nem sempre põe o cadeado.
