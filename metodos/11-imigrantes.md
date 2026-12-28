@@ -130,13 +130,14 @@ Serve quando o papel do Brasil diz "natural da França", mas o sobrenome soa ita
 2. Abra os [Archives de Corse](https://archives.isula.corsica/) e clique em **Etat civil**.
 3. Escolha a comuna na lista. A tela traz os livros dela, com os anos.
 4. Comece pela **table décennale**, o índice de dez em dez anos. Depois vá ao **registre des actes** do ano, com nascimentos (*naissances*), casamentos (*mariages*) e óbitos (*décès*).
-5. O livro abre pelo ícone da coluna **Voir le document**. Não abriu? Veja se o navegador bloqueou a janela.
+5. O livro abre pelo ícone da coluna **Voir le document**, em outra janela. Nada aconteceu? O navegador bloqueou: permita as janelas desse site e clique de novo. Para ir direto a uma página, escreva o número na caixa à esquerda e aperte Enter.
+6. O texto pode estar em **italiano**, mesmo com a ilha já francesa. Procure *nascita*, *matrimonio* e *morte* na margem, ao lado do nome.
 
 Exemplo inventado: o óbito de Bento Curió diz "natural da França, 80 anos" em 1920. O casamento do irmão dá a comuna. Procure Bento na *table décennale* que cobre 1840 e abra o livro do ano que ela indicar.
 
 *Engana* tomar "França" mais sobrenome italiano por prova: isso é só pista, até um registro dizer a comuna. Os anos mudam de uma comuna para outra.
 
-Em 28/12/2026 a lista de uma comuna abriu sem cadastro e trouxe 15 livros, de 1800 a 1902. **Não conseguimos abrir as páginas de um livro**, talvez por bloqueio de janela. Se você abrir, conte como fez.
+Em 28/12/2026 a lista de uma comuna abriu sem cadastro e trouxe 15 livros, de 1800 a 1902. Um livro de 1820 a 1839 abriu com 210 imagens, em italiano nas páginas que lemos, e nele achamos um nascimento e um casamento. O casamento trazia os pais dos noivos.
 
 ### Alemanha: Renânia do Norte-Vestfália
 Serve quando a busca pelo nome não achou nada. O arquivo estadual tem **duas listas**: a dos livros com foto e a dos livros com índice de nomes. A segunda é menor.
