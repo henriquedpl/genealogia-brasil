@@ -25,6 +25,20 @@ A Diocese de São Pedro do Rio Grande do Sul (Porto Alegre) foi criada em **1848
 
 Para famílias de origem **alemã e pomerana**, grande parte dos registros do século 19 e início do 20 está nas comunidades da **Igreja Evangélica de Confissão Luterana (IECLB)** ou da **Igreja Evangélica Luterana do Brasil (IELB)**, e não nos livros católicos. Muitos assentos antigos estão escritos em alemão (às vezes em caligrafia gótica *Kurrent*).
 
+### Colônia alemã católica: o casamento pode dizer a aldeia
+O assento traz os pais dos noivos. Quando um deles nasceu na Europa, pode trazer também a aldeia e o bispado. Isso dá o que falta para procurar o batismo lá.
+
+1. No FamilySearch, abra a coleção "Brasil, Rio Grande do Sul, Registros da Igreja Católica, 1738-1952" e escolha o lugar, a paróquia e o livro. Três que abriram com conta grátis:
+   - **São Leopoldo**, Nossa Senhora da Conceição, Matrimônios de maio de 1854 a setembro de 1873 (213 imagens);
+   - **São José do Hortêncio**, São João, Matrimônios de setembro de 1850 a maio de 1876 (164 imagens). Tem casamentos da capela de Bom Princípio;
+   - **Harmonia**, São João de Nepomuceno, Matrimônios de abril de 1888 a dezembro de 1923 (112 imagens). Tem casamentos da capela da Linha Bonita.
+2. Leia a imagem e procure "natural de" e "Bispado de". `Treviris` é Trier.
+3. Se for Trier, procure o batismo na coleção "Deutschland, Rheinland, Bistum Trier, katholische Kirchenbücher, 1543-1958", também no FamilySearch. Use o nome em alemão (Pedro vira Peter), a aldeia e os pais.
+
+Exemplo inventado: o noivo Pedro Jatobá, "natural de Aldeia Tal, Bispado de Treviris", filho de Bento e Rita, é procurado como Peter, na Aldeia Tal, com os mesmos pais.
+
+*Engana* de três jeitos. O índice automático erra muito o sobrenome alemão: se o nome não vier, procure pelo primeiro nome, ano, lugar e pais. A capela fica no livro da paróquia, que pode ter o nome de outra cidade. E o noivo nascido no Brasil costuma vir só como "natural daqui", sem a aldeia dos pais. Lido em 28/12/2026: uma página de cada livro e, em Trier, só um registro do índice, sem a imagem.
+
 ## Cuidados daqui
 
 - **Dois arquivos diferentes em Porto Alegre:** não confunda APERS (inventários, escrituras e cartórios) com AHRS (imigração, colônias e terras). Quase toda pesquisa no RS precisa dos dois.
