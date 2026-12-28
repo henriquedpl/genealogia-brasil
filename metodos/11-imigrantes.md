@@ -27,7 +27,10 @@ Procure também: carteira de estrangeiro, processo de naturalização (SIAN), ha
 1. Busque na internet o nome entre aspas, com "carta de naturalisação" (grafia da época) e o ano. A [legislação da Câmara](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1097-10-setembro-1860-556058-publicacaooriginal-75651-pl.html) tem o texto inteiro, sem cadastro.
 2. Não veio? Tire o sobrenome e deixe os prenomes, a nacionalidade e a província. Sobrenome estrangeiro saía torto: Jatobacci pode virar "Jatobak" (exemplo inventado).
 3. Confira com outro papel que diga "naturalisado" na mesma província.
-4. Com a data do decreto, procure o processo no [SIAN](https://sian.an.gov.br), que pede cadastro.
+4. Procure o processo no [SIAN](https://sian.an.gov.br), que pede cadastro: "Fundos/Coleções", "Pesquisa Livre". Os processos ficam no fundo BR RJANRIO A9 (Nacionalidades, IJJ6), muitos com PDF.
+   - A busca é por frase exata e segue o título da ficha: "processo de naturalização de antonio". Para religioso: "processo de naturalização de padre".
+   - **Não use o filtro de ano:** muita ficha está sem data e some da lista.
+   - Deu zero? Teste com outros nomes do mesmo decreto. Em 28/12/2026, três nomes de um decreto de 1860 estavam lá e outros três, não.
 
 O decreto autoriza a carta, mas não prova que ela foi entregue. Também não dá idade, pais nem a data da chegada.
 
