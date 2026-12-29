@@ -122,6 +122,27 @@ Quase nada anda na Itália sem o nome do **comune** (município) ou da **frazion
 
 Escrito por [brunomartinsmv](https://github.com/brunomartinsmv), no [PR 27](https://github.com/jotage0410/genealogia-brasil/pull/27). Em 27/12/2026 ele viu quais endereços abrem. **Ninguém fez ainda uma busca com nome aqui.** Se você fizer, conte o que deu.
 
+### Luxemburgo e a divisa da França com o Sarre: que livro abre
+Serve para família "alemã" que veio de aldeia perto de Trier, Echternach ou Saarlouis. Ali a fronteira mudou, e o papel pode estar no país vizinho.
+
+**Luxemburgo.** A coleção "Luxembourg, Church and Civil Registration, 1601-1923", no FamilySearch, tem índice e, nos livros que testamos, imagem aberta.
+
+1. Na [busca de registros](https://www.familysearch.org/pt/search/record/results), escreva o homem e, em cônjuge, o sobrenome de solteira da mulher.
+2. Achou o casamento civil, de cerca de 1800 em diante? Abra a imagem. Ele dá o dia e o lugar em que cada noivo nasceu, os pais e, às vezes, o dia em que um deles morreu.
+3. Com o nome dos pais, busque o casamento deles na igreja. Está em latim: *filius legitimus* é filho legítimo, e *p.m.* junto de um nome quer dizer já falecido.
+
+**Aldeias da divisa.** De 1815 a 1829, parte das aldeias que hoje são da Moselle, na França, ficou com a Prússia. O registro desses anos pode estar em alemão, no livro da prefeitura alemã vizinha.
+
+1. No [catálogo](https://www.familysearch.org/search/catalog), busque pelo lugar, com o nome francês: `France, Moselle, ALDEIA`.
+2. Olhe a lista toda. Villing, por exemplo, tem o livro francês e também o de [Kerlingen, 1816-1875](https://www.familysearch.org/search/catalog/54838), onde a aldeia se chama Willingen.
+3. Na coluna "Format", veja se a câmera traz um aviso. O [livro francês de Villing](https://www.familysearch.org/search/catalog/495316) só abre em [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator). O alemão abriu em casa.
+
+Exemplo inventado: Bento Jatobá casou em 1811 em uma aldeia de Luxemburgo. O papel diz que é filho de Simão Jatobá e Rita Curió. Uma busca por Simão, com a mulher Curió, traz o casamento de 1785, com os avós de Bento.
+
+*Engana* o sobrenome, que muda de um papel para outro: confira a profissão e a aldeia. A idade do óbito é redonda e pode errar vários anos. Nos livros de Kerlingen, de 1816 a 1820 cada aldeia tem o seu caderno: não achar em um não vale para os outros. Os livros católicos da diocese de Trier que testamos têm índice em casa, mas a imagem só em centro.
+
+Testado em 29/12/2026: em Luxemburgo, um casamento civil, um óbito, um casamento e um batismo de igreja, de 1763 a 1812, todos na imagem; em Kerlingen, dois filmes abertos.
+
 ### Alemanha: Renânia do Norte-Vestfália
 Serve quando a busca pelo nome não achou nada. O arquivo estadual tem **duas listas**: a dos livros com foto e a dos livros com índice de nomes. A segunda é menor.
 
