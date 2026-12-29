@@ -52,6 +52,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 | Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati). Não sabe a província? [Mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes). Província de Pádua: [no FamilySearch](#itália-registro-civil-de-pádua-no-familysearch-com-imagem) |
 | França: Córsega | [Arquivo da ilha](#frança-registro-civil-da-córsega), registro civil por comuna, grátis e sem cadastro |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar) |
+| França | [FranceArchives](#frança-uma-busca-só-em-muitos-arquivos), uma busca por nome em muitos arquivos |
 | Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país) |
 | Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
@@ -269,6 +270,21 @@ Exemplo inventado: o óbito de Bento Curió diz "natural da França, 80 anos" em
 *Engana* tomar "França" mais sobrenome italiano por prova: isso é só pista, até um registro dizer a comuna. Os anos mudam de uma comuna para outra.
 
 Em 28/12/2026 a lista de uma comuna abriu sem cadastro e trouxe 15 livros, de 1800 a 1902. Um livro de 1820 a 1839 abriu com 210 imagens, em italiano nas páginas que lemos, e nele achamos um nascimento e um casamento. O casamento trazia os pais dos noivos. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 76](https://github.com/jotage0410/genealogia-brasil/pull/76).
+
+### França: uma busca só em muitos arquivos
+Serve quando você tem um sobrenome francês pouco comum e não sabe em que arquivo procurar. Serve mais ainda para padre, militar, policial e funcionário, que deixaram pasta com nome no governo. O [FranceArchives](https://francearchives.gouv.fr/fr/) junta o catálogo do Arquivo Nacional da França, do arquivo das colônias (ANOM) e de muitos arquivos de cidade e departamento.
+
+1. Escreva só o sobrenome na busca e toque em **Rechercher**.
+2. À esquerda, abra **Dates**, ponha **Année de début** e **Année de fin** e toque em **Valider**.
+3. Faça outra busca com o sobrenome e o ofício em francês: `prêtre` (padre), `militaire`, `passeport`.
+4. **Clique no nome.** A lista não mostra tudo: é na ficha, em **Contenu**, que vem o resumo da pasta.
+5. Anote a **Cote**, que é o código da pasta. É com ela que se pede a cópia. O botão **Voir sur le site d'origine** leva ao arquivo que guarda o papel.
+
+Exemplo inventado: Rita Curió sabe que o tio-bisavô, o padre Jatobaux, veio da França por volta de 1860. Ela busca `Jatobaux prêtre`, com datas de 1830 a 1880. Aparece "JATOBAUX, B.", e a ficha diz que ele foi missionário numa colônia francesa antes de vir. É uma etapa da vida que os papéis do Brasil não contavam.
+
+*Engana* porque é catálogo, e não o papel: muitas pastas não têm foto e trazem só as iniciais. Iniciais iguais são pista, não prova. A data pode ser a do conjunto inteiro, como "1870 a 1970". Não substitui o livro de nascimento, que está no site do arquivo de cada departamento. O endereço copiado de uma ficha às vezes dá "Page non trouvée": volte à busca e clique no nome.
+
+*Testado* em 28/12/2026, grátis e sem conta: um sobrenome raro trouxe 204 resultados, 14 deles entre 1790 e 1885, e a ficha de um padre deu a carreira dele. Não pedimos cópia. O endereço veio da [lista de fontes por país reunida por danmunz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2), em inglês, que tem mais de mil sites de 110 países e serve para famílias de outros lugares.
 
 ### Alemanha: Renânia do Norte-Vestfália
 Serve quando a busca pelo nome não achou nada. O arquivo estadual tem **duas listas**: a dos livros com foto e a dos livros com índice de nomes. A segunda é menor.
