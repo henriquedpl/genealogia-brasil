@@ -395,6 +395,17 @@ Exemplo inventado: o óbito de Bento Curió diz "natural da França, 80 anos" em
 
 Em 28/12/2026 a lista de uma comuna abriu sem cadastro e trouxe 15 livros, de 1800 a 1902. Um livro de 1820 a 1839 abriu com 210 imagens, em italiano nas páginas que lemos, e nele achamos um nascimento e um casamento. O casamento trazia os pais dos noivos. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 76](https://github.com/jotage0410/genealogia-brasil/pull/76).
 
+**Censos da Córsega: a casa inteira em uma página.** O mesmo site tem os *Recensements de population*. Servem para achar irmãos, parentes que moram junto e vizinhos do mesmo sobrenome, também quando falta o livro de nascimentos.
+
+1. No menu à esquerda, clique em **Recensements de population**, escolha a comuna e pesquise.
+2. Comece pelo censo mais perto do ano em que a família saiu. O de 1851 traz nome, profissão, estado civil e idade, e costuma dizer o parentesco: *sa femme*, *leur fils*, *son frère*.
+3. Leia também as casas de antes e de depois.
+4. Volte à **table décennale** com o nome e o ano calculado pela idade, e abra o registro. É ele que confirma os pais.
+
+Exemplo inventado: em 1851, Bento Curió mora com a mulher, três filhos e "Tomé, *son frère*". O irmão ainda não aparecia em papel nenhum. O casamento de Tomé dá os pais dos dois.
+
+*Engana:* a idade pode errar em alguns anos. No censo de 1818 que lemos, só o chefe da casa tem nome; mulher e filhos aparecem pela idade. Testado em 29/12/2026, sem cadastro, em uma comuna pequena, que tinha os censos de 1769, 1818, 1846, 1851, 1911, 1926 e 1931. Não testamos outras comunas.
+
 ### Bélgica: registro civil por aldeia
 Serve quando o papel do Brasil diz "natural da Bélgica" e dá o nome dos pais, mas a busca por nome não acha nada. Boa parte dos livros está em foto no FamilySearch, sem índice de nomes.
 
