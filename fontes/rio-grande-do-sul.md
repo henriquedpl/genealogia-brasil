@@ -244,7 +244,7 @@ Há registro civil antes de 1889 em alguns lugares. Em Camaquã, o escrivão de 
 
 Exemplo inventado: a busca por Bento Jatobá traz só a assinatura dele no alto de uma página. Na imagem anterior está o óbito do tio, com os pais e a aldeia de origem.
 
-*Testado* em 28/12/2026: um óbito de 1876 lido na imagem, achado pela assinatura de um sobrinho. *Engana* porque a transcrição erra nomes e idades, e as duas primeiras imagens têm cadeado. Não li o livro inteiro.
+*Testado* em 28/12/2026: um óbito de 1876 lido na imagem, achado pela assinatura de um sobrinho. *Engana* porque a transcrição erra nomes e idades, e as duas primeiras imagens têm cadeado. Não li o livro inteiro. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 186](https://github.com/jotage0410/genealogia-brasil/pull/186).
 
 ## Não serviu
 
