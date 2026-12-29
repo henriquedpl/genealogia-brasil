@@ -26,7 +26,7 @@ Muito padre francês, italiano, espanhol ou português serviu no Brasil do sécu
 
 Exemplo inventado: o padre Pietro Jatobá aparece no quadro de 1863 como "italiano, naturalisado". Em 1874, "Pietro Jatobá Sobrinho" é testemunha numa escritura na casa dele. O sobrinho chegou até 1874.
 
-**Quando engana:** a lista das colônias não dá idade nem pais, e pode ser outro padre de mesmo nome: junte a cidade de origem. "Sobrinho" sozinho não diz de quem: confirme em outro papel. E o tio ter vindo antes não prova que chamou alguém.
+**Quando engana:** a lista das colônias não dá idade nem pais, e pode ser outro padre de mesmo nome: junte a cidade de origem. "Sobrinho" sozinho não diz de quem: confirme em outro papel. E o tio ter vindo antes não prova que chamou alguém. Testado em 28/12/2026: uma página de cada uma das quatro fontes, lida na imagem. Só vimos o relatório do Rio Grande do Sul. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 153](https://github.com/jotage0410/genealogia-brasil/pull/153).
 
 ## Cuidados
 - "Capitão" de ordenanças ou da Guarda Nacional era posto local, não carreira no Exército.
