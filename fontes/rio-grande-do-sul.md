@@ -256,10 +256,10 @@ Os óbitos da zona rural perto da cidade (Costa do Retiro, Areal, Catovelo, Boa 
 | item 8 | 05/01/1918 a 06/11/1921 | imagem 217 |
 
 1. Abra o livro e vá às últimas vinte imagens: há um índice por letra, pelo **primeiro nome**, com a folha.
-2. Leia a letra na imagem. Em poucos minutos você sabe se a pessoa está em quase quatro anos de óbitos.
+2. Leia a letra na imagem. Em poucos minutos você vê se a pessoa aparece em quase quatro anos de óbitos.
 3. O declarante não entra no índice. Para achar o avô vivo que foi declarar a morte de um neto, use a [busca de texto](https://www.familysearch.org/en/search/full-text/), com o nome entre aspas e a cidade.
 
-Exemplo inventado: Bento Jatobá não está na letra B do índice, então não morreu ali naqueles anos. Mas `+"Bento Jatobá" +Pelotas` traz o óbito de um neto que ele declarou em 1916: estava vivo.
+Exemplo inventado: Bento Jatobá não está na letra B do índice. É sinal de que não morreu ali naqueles anos, mas não prova: o índice pode ter pulado alguém ou escrito o nome de outro jeito. Já a busca `+"Bento Jatobá" +Pelotas` traz o óbito de um neto que ele declarou em 1916: estava vivo.
 
 Em Canguçu, nos óbitos da sede (filme 004197444, itens 8 e 9, 1923 a 1932), o índice por letra fica no **começo** do livro.
 
