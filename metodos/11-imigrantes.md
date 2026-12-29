@@ -32,7 +32,7 @@ Procure também: carteira de estrangeiro, processo de naturalização (SIAN), ha
    - **Não use o filtro de ano:** muita ficha está sem data e some da lista.
    - Deu zero? Teste com outros nomes do mesmo decreto. Em 28/12/2026, três nomes de um decreto de 1860 estavam lá e outros três, não.
 
-O decreto autoriza a carta, mas não prova que ela foi entregue. Também não dá idade, pais nem a data da chegada.
+O decreto autoriza a carta, mas não prova que ela foi entregue. Também não dá idade, pais nem a data da chegada. Testado em 28/12/2026: um nome achado num decreto de 1860, com o sobrenome torto, bateu com um relatório da província de 1863. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 155](https://github.com/jotage0410/genealogia-brasil/pull/155).
 
 **Carteira de estrangeiro: "20 de agosto de 1938" não é a chegada.** Na carteira de identidade para estrangeiro dos anos 1940, essa data vem impressa. É a do [Decreto 3.010](https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-3010-20-agosto-1938-348850-publicacaooriginal-1-pe.html), que regulou a entrada de estrangeiros. Para achar a chegada:
 1. Na mesma carteira, veja a linha do desembarque. Pode estar riscada ou vazia.
