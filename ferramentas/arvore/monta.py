@@ -15,6 +15,7 @@ import argparse, base64, datetime, html, json, pathlib, re, shutil, subprocess, 
 AQUI = pathlib.Path(__file__).resolve().parent
 TETO = 15 * 1024 * 1024  # tamanho máximo do arquivo, antes de encolher as fotos
 IDADE = 110              # sem notícia de morte, quem nasceu há menos anos que isso conta como vivo
+DESCENDENTES = ('conjuge', 'filhos')  # só a pessoa da posição 1 tem
 NIVEIS = {'provado', 'certo', 'provavel', 'familia', 'pista'}
 DE = {4: 'avô, pai do pai', 5: 'avó, mãe do pai', 6: 'avô, pai da mãe', 7: 'avó, mãe da mãe'}
 ESCONDIDO = 'Pessoa viva'
@@ -39,6 +40,19 @@ def ano_de(v):
         return v
     m = re.search(r'(?<!\d)\d{4}(?!\d)', v) if isinstance(v, str) else None
     return int(m[0]) if m else None
+
+
+def outra_arvore(v, sem_vivos, avisos):
+    """O link para a segunda página da família, como a do casal que criou e a do casal de sangue. Só vale arquivo da mesma pasta."""
+    if not v:
+        return None
+    arq, nome = (str(v.get(k) or '').strip() for k in ('arquivo', 'nome')) if isinstance(v, dict) else ('', '')
+    if not nome or not re.fullmatch(r'[\w][\w .-]*\.html', arq):
+        avisos.append('familia.json: "outra_arvore" precisa de "nome" e de "arquivo", que é o nome de um .html da mesma pasta. O botão não entrou')
+        return None
+    if sem_vivos and not arq.endswith('-sem-vivos.html'):  # a página sem os nomes nunca leva para a que tem
+        arq = arq[:-5] + '-sem-vivos.html'
+    return {'arquivo': arq, 'nome': nome}
 
 
 def ger(pos):
@@ -419,6 +433,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None):
             elif p.get('irmaos'):
                 ficha_viva['irmaos'] = p['irmaos']
                 dos_lados(ficha_viva, ('irmaos',))
+            descendentes = [k for k in DESCENDENTES if pos == 1 and p.get(k)]
+            ficha_viva.update({k: p[k] for k in descendentes})
+            dos_lados(ficha_viva, descendentes)
             pessoas.append(ficha_viva)
             continue
         p['vivo'] = False
@@ -442,7 +459,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None):
         p['fatos'] = fatos
         p['passo'] = p.get('passo') if isinstance(p.get('passo'), dict) else {}
         p['passo']['docs'] = [str(x) for x in lista(p['passo'].get('docs'))]
-        dos_lados(p, ('irmaos', 'pares', 'irmaos_e_filhos'))
+        dos_lados(p, ('irmaos', 'pares', 'irmaos_e_filhos') + tuple(k for k in DESCENDENTES if pos == 1 and p.get(k)))
         anota(p)
         pessoas.append(p)
     if 1 not in vistos:
@@ -554,7 +571,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None):
     curtos = bf.get('nomes_curtos') if isinstance(bf.get('nomes_curtos'), dict) else {}
     familia = {'titulo': str(bf.get('titulo') or 'Nossa família'), 'ramos': {r: {'nome': n} for r, n in ramos.items()}, 'fora': sorted(fora),
                'nomes_curtos': {k: str(v) for k, v in curtos.items() if str(k).isdigit() and int(k) not in vivos},
-               'sem_vivos': bool(sem_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
+               'outra_arvore': outra_arvore(bf.get('outra_arvore'), sem_vivos, avisos), 'sem_vivos': bool(sem_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
     descartados = fichas(bp, 'descartados', 'pessoas.json', avisos)
 
     # fotos
@@ -654,13 +671,17 @@ def tira_vivos(esc, pessoas, docs, historias, arqs, avisos):
     for p in pessoas:
         if p['vivo']:
             q = {**p, 'nome': ESCONDIDO}
-            if p.get('irmaos'):
-                q['irmaos'] = parentes(p['irmaos'])
+            for k in ('irmaos', *DESCENDENTES):
+                if p.get(k):
+                    q[k] = parentes(p[k])
             novas.append(q)
             continue
         q = {k: v if k in ('nome', 'outros_nomes', 'irmaos', 'pares', 'irmaos_e_filhos', 'id') else esc.tudo(v, ('lugar', 'docs')) for k, v in p.items()}
         for k in ('irmaos', 'pares', 'irmaos_e_filhos'):
             q[k] = parentes(p[k])
+        for k in DESCENDENTES:
+            if p['pos'] == 1 and p.get(k):
+                q[k] = parentes(p[k])
         novas.append(q)
 
     ficam, troca, imagens = [], {}, {}

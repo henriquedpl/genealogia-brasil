@@ -12,7 +12,7 @@ Estão no [Digitarq](https://digitarq.arquivos.pt), da Torre do Tombo, com image
 4. Abra a ficha. Quando foi tratada pelo arquivo, a aba "Descrição" traz naturalidade, morada, pais, cônjuge, estado civil, acusação e as datas de prisão, sentença e auto-da-fé. Veja também "Atores relacionados".
 5. Para as fotos, use o botão que diz quantos ficheiros o processo tem. Cada imagem é uma página, numerada em sequência.
 
-Número com sufixo, como "proc. 1234-1", costuma ser de outra pessoa da mesma casa, processada na mesma época. Vale abrir.
+Número com sufixo, como "proc. 1234-1", costuma ser de outra pessoa da mesma casa, processada na mesma época. Vale abrir. A ficha do "-1" diz "sem imagem"? Leia o campo de história da ficha. "Encontra-se cosido ao processo n.º 1234" quer dizer que as folhas do "-1" foram costuradas no processo principal e estão nas imagens dele, em sequência. Exemplo inventado: as folhas 56 a 218 do 1234-1 começam na imagem 113 do 1234. Testado em 28/12/2026, num processo de Coimbra.
 
 ## Não trocar de pessoa
 
@@ -30,6 +30,33 @@ A ficha pode dizer "filha de [Simão Jatobá] e de Rita Curió". **O que está e
 - Trate como **provável** até achar o nome escrito no processo.
 - Se as partes legíveis do processo só citam a mãe, isso é informação. Não complete o pai por palpite (veja [prova](02-prova.md)).
 - Um nome estranho na tradição da família pode ser leitura errada de uma abreviatura. "Vio.te", por exemplo, é "Violante" e pode virar outro nome numa cópia mal lida.
+
+## Coimbra e Évora: a ficha por endereço e as siglas antigas
+
+### A ficha e as imagens pelo endereço
+O Digitarq também responde por endereço, sem login. Serve para ler a filiação de vários processos de um período sem abrir um por um, e para achar a sessão de genealogia sem folhear o processo inteiro.
+
+1. **Busca:** `https://digitarq.arquivos.pt/api/docs/search?query="Processo de NOME"&dateInitial=AAAA-MM-DD&dateFinal=AAAA-MM-DD&fromIndex=0`. Vêm 10 resultados por vez. Pedir mais com `max` não funciona: troque `fromIndex` por 10, 20, 30.
+2. **Ficha:** `https://digitarq.arquivos.pt/api/docs/details/ID`, com o ID que veio na busca. O campo `description` traz naturalidade, morada, pais, cônjuge, datas de prisão e de sentença e o auto-da-fé.
+3. **Imagens:** `https://digitarq.arquivos.pt/api/rdigital/ID?max=1000` lista as folhas digitalizadas. `filesCount` igual a 0 quer dizer que o processo só tem a ficha.
+4. **A genealogia:** nos processos de Coimbra do século 18 que lemos, a sessão de genealogia vem depois do inventário e da primeira confissão, com a palavra "Genealogia" no alto da folha. Abra uma imagem a cada 10 ou 20 para achar o trecho.
+
+Peça uma coisa de cada vez. Se vier o erro 429, o site está pedindo para esperar: pare um pouco antes de seguir. Não é para baixar o arquivo em massa.
+
+**Exemplo inventado:** a busca "Processo de Bento Jatobá" entre 1700 e 1705 dá um ID. A ficha diz "Pai: Simão Jatobá, sapateiro; Mãe: Rita Curió". Nas imagens 40 a 45, a genealogia diz os irmãos, os filhos e a idade de cada um.
+
+**Quando engana:** buscar pelo nome da aldeia não traz todos os réus de lá, porque a busca não lê a descrição inteira. Busque pelo nome do réu. Há fichas "Documento em falta". Testado em 28/12/2026, em quatro processos de Coimbra do século 18, lidos na imagem. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
+
+### "R.C." e "M.C." não são a sentença
+Nas fichas que vieram da base antiga de 1995 (elas dizem "Este registo foi migrado de uma base de dados Oracle"), o campo "Outros Dados" começa muitas vezes com **R.C.**, **M.C.** ou **M.M.C.** Isso é o **estado de conservação** do processo: razoável, mau, muito mau. Não quer dizer "reconciliado" nem "relaxado em carne".
+
+- A prova está na mesma ficha: mais abaixo, "Características físicas" diz "Razoável" quando há R.C., e "Má" quando há M.C. As fichas com M.M.C. dizem "retirado da leitura".
+- Há fichas com "R.C." que dizem, à parte, "mais tarde, foi reconciliado".
+- A ficha só tem "R.C."? Ela não diz nada da sentença. Procure nos processos de parentes, digitalizados: a confissão ou a genealogia costuma dizer "foi relaxado à justiça secular" ou "faleceu nos cárceres". As fichas novas escrevem a pena por extenso ("Sentença: auto-da-fé de ...").
+
+**Exemplo inventado:** "Outros Dados: R.C.; termo de soltura em 1660-05-24" quer dizer processo em estado razoável e réu solto no dia seguinte ao auto. Uma ficha só com "R.C." e sem termo de soltura pode ser de um réu relaxado.
+
+**Quando engana:** o Digitarq não explica a sigla em lugar nenhum, e é fácil ler R.C. como "reconciliado". Testado em 28/12/2026: uma ficha antiga só com "R.C." era de um réu relaxado num auto-da-fé, o que a confissão do filho, em outro processo, mostrou. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
 
 ## O que ler
 
@@ -52,6 +79,7 @@ A ficha pode dizer "filha de [Simão Jatobá] e de Rita Curió". **O que está e
 - **Denunciações e Confissões** das visitações da Bahia e de Pernambuco foram publicadas. Servem mesmo para quem nunca foi preso: veja [a família nos depoimentos](#a-família-nos-depoimentos).
 - **José Antônio Gonsalves de Mello, *Gente da Nação*** reúne famílias cristãs-novas de Pernambuco, com os processos citados.
 - **[BRASILHIS](https://brasilhis.usal.es)**, da Universidade de Salamanca, tem fichas de pessoas ligadas ao Brasil de 1580 a 1640, muitas com filiação, casamento e a fonte de onde vieram.
+- **Joy Oakley, *Lists of the Portuguese Inquisition*, vol. III, Coimbra 1565–1781** (Society of Heshaim, Londres, 2021) transcreve as listas dos autos-da-fé, com a sentença de cada réu. O índice de nomes e de lugares está num PDF grátis no site [sephardi.org.uk](https://www.sephardi.org.uk) (arquivo "Portuguese-inquisition-Vol-III-summary.pdf"). Procure "Sobrenome, Nome". Página sem † é do réu; página com † é de um parente citado na entrada de outro réu. Com o número da página, peça o livro impresso numa biblioteca. O PDF só traz o índice, não a sentença, e a cópia do texto pode juntar números: "952" pode ser a página 95 duas vezes. Usado em 28/12/2026 para achar réus de Coimbra; o livro impresso não foi visto.
 
 Livro e base são pista com página. Duas obras que repetem a mesma genealogia, uma copiando a outra, contam como uma prova só. Certificado de comunidade judaica feito para pedido de nacionalidade costuma se apoiar nessas genealogias publicadas: é pista forte, não prova de cada passo.
 
@@ -61,7 +89,8 @@ Quem ia à mesa do visitador, para denunciar ou confessar, dizia primeiro quem e
 
 **Os livros**
 - *Primeira Visitação do Santo Ofício às Partes do Brasil: Denunciações e Confissões de Pernambuco, 1593-1595* (Recife, FUNDARPE, 1984). Reúne em fac-símile as edições de 1929 e de 1970. Cobre também Itamaracá e Paraíba. Há PDF com texto pesquisável no [Internet Archive](https://archive.org/details/primeira-visitacao-do-santo-oficio-as-partes-do-brasil-denunciacoes-de-pernambuco_202212), grátis e sem conta.
-- Bahia, 1591 a 1593: há um volume de confissões e um de denunciações, publicados por Capistrano de Abreu. O de [confissões, na edição de 1922](https://archive.org/details/primeiravisita00sociuoft), está no Internet Archive, também grátis. A leitura automática dele erra muito: "cristão" vira "eristáo". Não pesquisamos nele. O de denunciações não achamos impresso.
+- Bahia, 1591 a 1593: há um volume de confissões e um de denunciações, publicados por Capistrano de Abreu. O de [confissões, na edição de 1922](https://archive.org/details/primeiravisita00sociuoft), está no Internet Archive, também grátis. A leitura automática dele erra muito: "cristão" vira "eristáo". Veja [como procurar nele](#o-livro-da-bahia-a-busca-comum-dá-zero). O de denunciações (São Paulo, Paulo Prado, 1925, 571 páginas) não achamos na internet. A [UFPE tem um exemplar](https://biblioteca.ufpe.br/acervo/303959), no catálogo, na Biblioteca de Ciências Jurídicas, com o número 272.2 M539p 1925. Só lemos a ficha.
+- Família de Pernambuco? O livro da Bahia também interessa: o visitador passou primeiro por lá, e trabalhos publicados citam denúncias feitas na Bahia, em 1591, contra moradores de Pernambuco. Isso nós só vimos em trecho.
 
 **Como fazer**
 1. Procure a pessoa no índice de nomes. No livro de Pernambuco são dois, um no fim das denunciações e outro no fim das confissões.
@@ -73,6 +102,17 @@ Quem ia à mesa do visitador, para denunciar ou confessar, dizia primeiro quem e
 7. Confira na imagem da página, não só no texto copiado.
 
 Exemplo inventado: Rita Curió depõe em 1594, com 30 anos, filha de Simão Jatobá e de Ana Sabiá, já defunta. Um lavrador que comia na casa dela a denuncia no mesmo ano e a chama "filha de Ana Sabiá, filha de Firmina Imbuia". Dois depoimentos, três gerações.
+
+### O livro da Bahia: a busca comum dá zero
+O texto do Internet Archive tem dois espaços entre as palavras. Quem baixa o arquivo e procura "Bento Jatobá" não acha, mesmo que ele esteja lá.
+
+1. Na página do livro, abra **Full Text** e salve o texto.
+2. Rode `python3 ferramentas/buscar_texto.py livro.txt "Bento Jatobá" --grafias`. Ele junta os espaços e as palavras partidas no fim da linha.
+3. Deu zero? Procure só o sobrenome, e depois um pedaço dele, como "atob". A leitura troca letra no meio do nome.
+4. Antes de aceitar o zero, procure um nome que está no índice do livro. Não voltou? O problema é a busca.
+5. Achou? Abra a imagem da página.
+
+*Engana* de três jeitos. Pedaço curto traz gente demais. O texto vem sem divisão de páginas: a ferramenta diz sempre "p. 1", então ache a página pelo leitor do site. E o nome no alto da página se repete: a contagem é de menções, não de pessoas.
 
 **O que dá para tirar além dos pais**
 - **Morte aproximada:** "defunta", ou "haverá quatro anos que é falecida".
@@ -94,3 +134,5 @@ O texto é duro: tem escravidão e denúncia entre parentes. Leia sabendo disso.
 Em 12/2026, [cassianoliveira](https://github.com/cassianoliveira) leu inteiros três processos da Inquisição de Lisboa, de 1543 a 1546, e as fichas de outros quatro, de homônimas, todos com imagem aberta no Digitarq. Não testamos processos dos tribunais de Coimbra e de Évora além da ficha, nem processos do século 17.
 
 Em 27/12/2026, ele baixou o livro de Pernambuco (754 páginas de PDF) e o Claude procurou nele uma família que já conhecia por genealogias. Dois antepassados depunham e declaravam os pais; outros quatro depoimentos falavam da geração de cima. Um dos anos de nascimento da árvore estava errado em 14 anos. As páginas principais foram conferidas na imagem. Busca de controle: dois sobrenomes que as genealogias citavam no livro apareceram, e outros da mesma árvore, de gente mais nova, não. Numa contagem automática, que é aproximada, 216 de 229 aberturas de depoimento diziam de quem a pessoa era filha.
+
+Em 28/12/2026, ele testou o livro de confissões da Bahia. Controle: 40 nomes tirados do índice do próprio livro, procurados só no corpo dele. Do jeito comum, no arquivo baixado, voltaram 0. Com `buscar_texto.py`, voltaram 25. Com `--grafias`, 32. Aceitando letras parecidas no nome e no sobrenome, 39. O exame foi só no texto digital; as páginas não foram conferidas na imagem.

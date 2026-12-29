@@ -1,12 +1,13 @@
 # Alagoas
 
-Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
+Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2026. Guia curto: cobre os livros de igreja de Viçosa e de Capela e o cartório de Viçosa. As partes de Quebrangulo, de Limoeiro de Anadia e do Arquivo Público são de [Lucasilva999](https://github.com/Lucasilva999), dezembro de 2026. Outras fontes do estado, mandadas por outras pessoas, estão na [lista](lista.md#acrescentadas-por-quem-usa): cartórios de Água Branca e de Pão de Açúcar e o catálogo do Arquivo Público.
 
 ## Pela internet
 
 | Fonte | O que tem e que anos cobre | Como usar | Controle |
 |---|---|---|---|
-| FamilySearch, [livros de Viçosa](https://www.familysearch.org/pt/records/images/search-results?place=3055320) | Igreja, livros do Arquivo Arquidiocesano de Maceió: casamentos de 1911 a 1927 (livros 9 a 14) e batismos de 1913 a 1926 (livros 30 a 37). Cartório, de 1892 a 1923 | Conta grátis. Folhear a imagem: o índice é incompleto (veja "Cuidados daqui") | li na imagem os livros de casamento 12, 13 e 14, em 27/12/2026. Os de batismo, só vi na lista |
+| FamilySearch, [livros de Viçosa](https://www.familysearch.org/pt/records/images/search-results?place=3055320) | Igreja, 27 livros do Arquivo Arquidiocesano de Maceió. Casamentos de 1911 a 1951, com falhas (livros 9 a 15, 17, 18 e 20 a 27). Batismos de 1913 a 1926 (30 a 37), de 1931 e 1932 (44A) e de 1936 a 1938 (52, com aviso de restrição). Nenhum batismo de 1927 a 1930 | Conta grátis. Folhear a imagem: o índice é incompleto (veja "Cuidados daqui") | li na imagem os livros de casamento 12, 13 e 14, em 27/12/2026. Os outros, só vi na lista |
+| FamilySearch, [cartório de Viçosa](https://www.familysearch.org/pt/search/catalog/koha:639546) | Nascimentos de 1889 a 1921 e de 1924, casamentos de 1889 a 1923, óbitos de 1892 a 1898 | Conta grátis. Clicar em "Ir para a imagem". A primeira tem cadeado? Digite um número mais adiante: o miolo pode abrir | li a lista em 27/12/2026. No filme 004090023, as cinco primeiras imagens têm cadeado e as seguintes abrem. Em 28/12/2026 li inteiro o filme 004090338 (veja abaixo) |
 | FamilySearch, [livros da igreja de Capela](https://www.familysearch.org/pt/search/catalog/olib:2813898), paróquia Nossa Senhora da Conceição | Casamentos de 1912 a 1952 (filmes 5536793 a 5536798) e batismos de 1912 a 1926 (filmes 5536739 a 5536744), sem aviso de restrição. Batismos de 1926 a 1959, com aviso de restrição | Conta grátis. Mudar a lista para 50 por página e clicar no ícone ao lado do livro. O texto completo só aparece ligado aos batismos 1, 3 e 6; nos casamentos é preciso folhear | li a lista de livros e os avisos em 27/12/2026. No livro 3 de casamentos, as imagens 1 e 2 têm cadeado e a 7 abriu. Não folheei os livros |
 | FamilySearch, [registros paroquiais de 1857 a 1898](https://www.familysearch.org/pt/search/catalog/koha:163817), igreja de Atalaia, e [cartório de Capela, de 1893 a 1923](https://www.familysearch.org/pt/search/catalog/koha:448461) | Os anos antes dos livros da paróquia de Capela | Conta grátis | só vi no catálogo |
 
@@ -19,6 +20,67 @@ Quem testou e quando: [Slayther13](https://github.com/Slayther13), dezembro de 2
 | 14 | 005536561 | junho de 1924 a 29/01/1927 | Imagens 1 a 3 com cadeado |
 
 No livro 14, o número do casamento pula de 116 para 197 em 1926. Não falta folha: é erro de quem numerou.
+
+**Cartório, filme 004090338:** casamentos de 28/02/1908 a 27/07/1918, em quatro livros e 639 imagens. Só 23 têm cadeado, todas no começo ou no fim de cada livro. O quarto livro traz também nascimentos registrados com atraso, de gente já adulta.
+
+**Exemplo inventado:** Bento Jatobá e Rita Curió casaram na igreja de Viçosa em 1938. O livro é o 20, de 1937 a 1939.
+
+### Quebrangulo, que já se chamou Vitória
+
+De 27/09/1890 a 20/06/1928 o município se chamou **Vitória** (nos papéis, Victoria), segundo a [ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/quebrangulo.pdf). Era de Viçosa, a antiga Assembléia, até 1872 e de novo por alguns meses em 1890. Paulo Jacinto foi distrito dele até 1953.
+
+| Fonte | O que tem | Repare |
+|---|---|---|
+| FamilySearch, [cartório de Quebrangulo](https://www.familysearch.org/pt/search/catalog/koha:448750) | Nascimentos de 1877 a 1880 (filme 4090384, item 4) e de 1892 a 1920 (4090387); casamentos de 1904 a 1911 e de 1911 a 1917 (4090394, itens 1 e 2) e de 1918 a 1921 (4090395); óbitos de 1895 em diante (4090396) | Abre de casa, com conta grátis. O catálogo para em 1921. Muita gente se registrou adulta: procure também anos depois do nascimento. Li ou busquei por amostra, de 23 a 26/12/2026 |
+| [Catálogo do Arquivo Público de Alagoas](https://www.arquivopublico.al.gov.br/documentos?task=download.send&id=128&catid=9&m=0) | Caixas de Quebrangulo, quase todas de anos que o FamilySearch não tem: nascimentos de 1910 e 1933 (caixa 5129), 1933 (4173), 1936 e 1937 (4160), 1940 (2979), 1944 (2814); casamentos dos anos 1930 (2996); óbitos de 1939 a 1941 (2781) | Só li a lista, em 28/12/2026. A caixa 2996 está com os anos invertidos ("1939-1934"). Consulta em Maceió, com agendamento |
+| [Recenseamento de 1920, volume de Alagoas](https://archive.org/details/recenseamento1920al) | Donos de terra, com o nome do sítio | O município está como **Victoria**, págs. 163 a 170. Li na imagem em 26/12/2026 |
+
+**Exemplo inventado:** Bento Jatobá nasceu em Quebrangulo em 1910. No papel está "Victoria", ou "cidade da Victoria, Estado das Alagoas". Procure com os dois nomes.
+
+**Quando engana:** existe Vitória de Santo Antão, em Pernambuco, e a capital do Espírito Santo. "Victoria" sozinha não basta: confira o estado na abertura do livro. Bom Conselho e Correntes, em Pernambuco, ficam perto, e a mesma família pode aparecer nos dois estados: veja [Pernambuco](pernambuco.md).
+
+### Limoeiro de Anadia, e as cidades que saíram dela
+
+O município se chamou só **Limoeiro** até o fim de 1943 e foi de Anadia até 1882. Quem nasceu em Arapiraca, Junqueiro ou Taquarana pode estar nos livros dele. Datas das fichas do IBGE, lidas em 28/12/2026.
+
+| Hoje | Quando era de Limoeiro | Outro nome |
+|---|---|---|
+| [Arapiraca](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/arapiraca.pdf) | até 1924 | |
+| [Junqueiro](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/junqueiro.pdf) | até 1903, de 1932 a 1935 e de 1938 a 1947 | |
+| [Taquarana](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/taquarana.pdf) | até 1962 | Cana Brava, até 1943; Cana Brava dos Paes, de 1954 até por volta de 1962 |
+| Coité do Nóia | até 1962; depois, de Taquarana, até 1963 | Coité |
+
+**Cartório de [Limoeiro de Anadia](https://biblioteca.ibge.gov.br/visualizacao/dtb/alagoas/limoeirodeanadia.pdf) no FamilySearch**, visto em 24/12/2026, com conta grátis. Não achei livro de igreja no catálogo.
+
+| Tipo | Anos | Filmes que usei |
+|---|---|---|
+| Nascimentos | 1888 a janeiro de 1933 | 7023141 (nov/1926 a jan/1933): só uma imagem abriu, e as vizinhas têm cadeado |
+| Casamentos | 1889 a 1954 | 7023164 (1922 a 1926); 7023165 (1926 a 1935), com **índice datilografado no fim**, com noivo e noiva; 7023166, 7023206, 7023207, 7023208 e 7023217 (1935 a 1950); 7023232 (1950 a 1954), com imagens restritas |
+| Óbitos | 1889 a 2005 | 7023277 (1962 a 1978) |
+
+Só fiz buscas na transcrição e abri folhas soltas: não li nenhum desses livros inteiro.
+
+**Exemplo inventado:** Rita Curió nasceu em 1935, e os nascimentos param em 1933. Procure o casamento dos pais, Bento Jatobá e Ana, no índice do fim do 7023165. Se eles eram de Arapiraca e casaram em 1920, o lugar no papel pode ser Limoeiro.
+
+**Quando engana:** há Limoeiro em Pernambuco e Limoeiro do Norte no Ceará. Imagem restrita não entra na busca: no livro de 1950 a 1954, a busca deu zero para uma família que tem registro nele. E o ano da lei não garante em que cartório a família foi: tente os dois.
+
+## Arquivo Público de Alagoas: como pedir
+
+Fica em Maceió, na rua Sá e Albuquerque, em Jaraguá. Regras das [normas do Arquivo e dos formulários](https://www.arquivopublico.al.gov.br/servicos/atendimento), lidas em 28/12/2026. **Ainda não fiz um pedido:** não sei quanto demora na prática.
+
+1. Ache a caixa no [catálogo](https://www.arquivopublico.al.gov.br/documentos?task=download.send&id=128&catid=9&m=0): procure no PDF o nome da cidade, também o antigo, e anote o número e os anos.
+2. Faça o cadastro de pesquisador, uma vez só. Há formulário na página de atendimento. Pede CPF e documento com foto.
+3. Marque a visita com pelo menos três dias úteis de antecedência, na sede, por telefone ou por e-mail. O horário é de segunda a sexta, das 8h às 14h, para maiores de 18 anos.
+4. Diga o assunto certo: só mostram o que foi pedido. Outro assunto exige novo agendamento.
+5. Leve lápis e papel. Foto, só com autorização e sem flash. Pode ser preciso levar luvas e máscara.
+
+A consulta é grátis; a cópia é paga por quem pede.
+
+**Mora longe?** As normas dizem que "em casos especiais" atendem por telefone e e-mail. Há também um formulário de solicitação de pesquisa na mesma página. Mande o número da caixa, o ano e o nome.
+
+**Exemplo inventado:** "Procuro o nascimento de Rita Curió, em Quebrangulo, em 1936, filha de Bento Jatobá. No catálogo, a caixa é a 4160."
+
+**Quando engana:** o catálogo diz o que há na caixa, não que o livro está inteiro ou legível. Registro recente pode ser de gente viva: não se publica.
 
 ## Como usar
 
@@ -35,14 +97,13 @@ O batismo está nos livros com aviso de restrição, mas o casamento dos pais po
 
 ## Cuidados daqui
 - **O índice de Viçosa é incompleto.** De 10 casais lidos no papel do livro 12, só 4 vieram na busca de registros. O texto completo não trouxe nenhum dos 2 que testei. A grafia pode ser outra no índice, então a conta pode ser um pouco melhor.
-- **Viçosa pode aparecer como Assembléia**, nome antigo da cidade.
+- **Viçosa pode aparecer como Assembléia**, nome antigo da cidade, e **Quebrangulo como Vitória ou Victoria**.
 - **Há outra Capela, em Sergipe**, e a busca mistura as duas. Também há Viçosa em Minas Gerais e no Ceará. Escolha o lugar na lista que o site abre.
-- **"Sem aviso" no catálogo não garante tudo.** O livro pode ter imagens com cadeado dentro.
-
-## Não serviu
-- Cartório de Viçosa: abri só a primeira imagem de quatro livros, todas com restrição. Não testei o miolo.
+- **"Sem aviso" no catálogo não garante tudo.** O livro pode ter imagens com cadeado dentro. E cadeado na primeira imagem não quer dizer que o livro todo está fechado.
 
 ## Falta escrever
-- Batismos de Viçosa e casamentos de Capela, na imagem.
+- Batismos de Viçosa, casamentos da igreja de Viçosa fora dos livros 12 a 14 e casamentos de Capela, na imagem.
 - Como pedir busca no Arquivo Arquidiocesano de Maceió.
+- Quanto demora e o que responde o Arquivo Público de Alagoas a um pedido de longe.
+- Limoeiro de Anadia: ler os casamentos na imagem.
 - As outras cidades do estado.

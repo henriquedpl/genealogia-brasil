@@ -12,6 +12,39 @@ Livros, almanaques, jornais e índices, um por um: [lista.md](lista.md).
 | [Hemeroteca Digital](https://memoria.bn.gov.br/hdb/uf.aspx) | Jornais de todo o país | Grátis, com código de verificação | usado |
 | [Registro Civil](https://www.registrocivil.org.br) | Pedir certidão | Pago | usado só para pedido |
 | [Cartórios do Brasil](https://transparencia.registrocivil.org.br/cartorios) | Achar o cartório da cidade | Grátis | conferido |
+| [CNF Brasil](https://www.falecidosnobrasil.org.br/) | Achar o óbito de quem morreu nos últimos anos, quando o FamilySearch ainda não indexou. Devolve cidade e UF do óbito, a data e o **primeiro nome da mãe**: uma geração acima, de graça | Grátis. Pede verificação humana, que é a pessoa quem faz. "Ver Cartório" vem desabilitado. **Só cobre óbito do ano 2000 para cá**, e a cobertura **muda muito de município para município**: antes de concluir algo de uma busca vazia, procure um primeiro nome muito comum na mesma cidade e veja quantos voltam. [Cuidado: são dois formulários](#cnf-brasil-cuidado-ele-tem-dois-formulários) | usado |
+
+### CNF Brasil: cuidado, ele tem dois formulários
+O Cadastro Nacional de Falecidos cobre óbitos **de 2000 em diante**, e a cobertura muda de município para município. Quando acha, devolve a cidade, a data do falecimento e **o primeiro nome da mãe**, que costuma ser um nome novo na árvore. O botão "Ver Cartório" é pago e fica desabilitado, mas com a cidade e a data o cartório já localiza a certidão pelo índice.
+
+O site tem dois campos de busca, e eles não se comportam igual:
+
+1. O da **página inicial** fica atrás de uma verificação Cloudflare, que leva uns 20 segundos. Quem marca a verificação é a pessoa, nunca o Claude.
+2. O repetido no alto da **página de resultado** (`resultado2.php`) tem dois defeitos. Antes de a verificação passar pela primeira vez na sessão, ele devolve "Nenhum resultado encontrado" para **qualquer** nome, inclusive um que existe. E, depois, ele pode devolver a contagem nova e, abaixo dela, **a ficha da busca anterior**.
+
+**Como usar:** faça toda busca pela página inicial, e depois de cada uma **confira se o nome na ficha é o que você pediu**. Se não for, refaça pela página inicial.
+
+**Exemplo inventado:** você procura `JOAQUIM BENEDITO ARAGÃO` e logo depois `MARIA ARAGÃO ROCHA` no formulário de resultado. As duas podem mostrar a ficha do Joaquim. Pela página inicial, cada uma mostra a sua.
+
+**O que voltou no teste, em 28/12/2026:** três nomes, dois existindo na base e um não. O zero falso antes da verificação apareceu em todos os três; a ficha grudada da busca anterior, em um.
+
+**Quando engana:** a contagem no alto pode estar certa enquanto a ficha mostrada está errada, então não confie na contagem sozinha. E, como o site começa em 2000, zero não quer dizer que a pessoa esteja viva: pode ter morrido antes. Antes de concluir, teste o zero com um primeiro nome comum na mesma cidade. Dica de [araujogbs](https://github.com/araujogbs), no [PR 97](https://github.com/jotage0410/genealogia-brasil/pull/97).
+
+### CNF Brasil: ele procura pelo começo do nome
+Esta armadilha faz perder gente na base, e nada na tela avisa.
+
+A busca olha o **começo do nome**. Digitar `SILVA` traz SILVANETE, SILVANA e SILVANO, e **não traz** quem tem "da Silva" no fim. Escreva o nome **desde a primeira palavra**. O mínimo é de três letras: com menos, abre um aviso.
+
+Mais três coisas vistas no mesmo teste:
+- Na página de resultado, **o filtro de estado e cidade funciona**, mas só se o nome for escrito de novo ali. Continue conferindo se a ficha é de quem você pediu.
+- O endereço de uma página de resultado **não abre de novo por link**: volta para a página inicial. Para passar de página, clique.
+- A verificação do Cloudflare na maioria das vezes passa sozinha. Quando aparece a caixinha "Verify you are human", quem marca é a pessoa.
+
+**Exemplo inventado:** você procura **Bento Jatobá**, falecido numa cidade pequena. Nome exato: zero. Então filtra a cidade e busca "MAR", que pega Maria, Mário e Marcos: voltam só 3 registros, todos depois de 2015. Isso não diz que Bento está vivo. Diz que a base tem muito pouco daquela cidade.
+
+**Testei** em 29/12/2026: busquei pela página inicial e pela de resultado, com nome exato e solto, com e sem filtro de cidade. O teste de cobertura com um começo de nome comum devolveu milhares no país e **três** na cidade pequena.
+
+**Quando engana:** a pessoa parece não existir quando só faltou escrever o nome desde o início. E o zero de uma cidade pequena parece prova de que não houve óbito, e não é. Dica de [araujogbs](https://github.com/araujogbs), no [PR 245](https://github.com/jotage0410/genealogia-brasil/pull/245).
 
 ## Arquivos e bibliotecas
 
@@ -20,6 +53,7 @@ Livros, almanaques, jornais e índices, um por um: [lista.md](lista.md).
 | [SIAN, Arquivo Nacional](https://sian.an.gov.br) | Estrangeiros, naturalização, terras, governo | conferido |
 | [Outras bases do Arquivo Nacional](https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases) | Acervo judiciário do Rio (casamentos, inventários, "Escravos"), ofícios de notas do Rio, portugueses de 1808 a 1842 | página conferida; algumas bases fora do ar no dia |
 | [Projeto Resgate](https://resgate.bn.gov.br) | Papéis do Brasil colônia guardados em Lisboa, por capitania | conferido |
+| [DIBRARQ, Arquivo Nacional](https://dibrarq.arquivonacional.gov.br/) | Achar qual arquivo guarda um acervo, por município, instituição ou assunto. É diretório de arquivos, não índice de pessoas | o endereço abriu em 29/12/2026 e pediu código de verificação, que é a pessoa quem digita. Falta testar a busca. Dica de [lulibrbs-lgtm](https://github.com/lulibrbs-lgtm), no [PR 239](https://github.com/jotage0410/genealogia-brasil/pull/239) |
 | [Biblioteca Digital do Senado](https://www2.senado.leg.br/bdsf) | Livros raros em PDF | usado. Pode pedir verificação: a pessoa baixa |
 | [Biblioteca Digital da Câmara](https://bd.camara.leg.br) | Annaes dos deputados, com eleição contestada e nomes do interior | usado |
 | [Brasiliana, USP](https://digital.bbm.usp.br) | Livros raros, dicionário de Sacramento Blake | usado |
@@ -29,14 +63,56 @@ Livros, almanaques, jornais e índices, um por um: [lista.md](lista.md).
 | [Internet Archive](https://archive.org) | Relatórios de província, almanaques, índices de arquivo | usado |
 | [Endangered Archives, Biblioteca Britânica](https://eap.bl.uk) | Arquivos brasileiros fotografados: cartórios, paróquias | usado. Pede verificação humana |
 | Ficha da carteira de trabalho, [acervo da DRT-RS na UFPel](https://wp.ufpel.edu.br/acervosdocumentaisndh/delegacia-regional-do-trabalho/) | Só Rio Grande do Sul, [1933 a 1968](https://anais-siiepe.ufpel.edu.br/2024/CH_05150.pdf): cerca de 630 mil fichas, com pais, data e lugar de nascimento, estado civil, número de filhos, endereço, profissão, firma e foto. Umas 46 mil, de 1933 a 1944, estão num banco de dados | página conferida. Pergunte ao [núcleo, em Pelotas](https://wp.ufpel.edu.br/ndh/contato/): não sabemos se atende à distância |
-| [Diário Oficial da União](https://pesquisa.in.gov.br/imprensa/core/start.action) | Nomeação, aposentadoria, naturalização | conferido |
+| [Diário Oficial da União](https://pesquisa.in.gov.br/imprensa/core/start.action) | Nomeação, aposentadoria, naturalização. **A [busca por texto](https://www.in.gov.br/consulta/-/buscar/dou) não acha nada de 1964 a 1990:** esses anos só se leem por data, página a página. Zero ali não quer dizer que a pessoa não saiu no diário | conferido. Em 28/12/2026, um nome de controle que saiu no diário nos anos 1970 deu zero de 1970 a 1990 e achou atos de 2018 a 2024 |
+| [*Brasil: Nunca Mais*](https://www.marxists.org/portugues/tematica/livros/nunca/03.htm), cópia em PDF dos tomos | Presos políticos e processos da Justiça Militar, 1964 a 1979: quadros com os denunciantes, os agentes citados e o número de cada processo ("BNM"), e trechos dos depoimentos. Serve para parente já falecido que foi preso, processado ou citado. Passo a passo em [Brasil: Nunca Mais](#brasil-nunca-mais-do-quadro-ao-depoimento) | pesquisado em 28/12/2026, com o site do BNM Digital fora do ar |
 | [Justiça Aberta, CNJ](https://www.cnj.jus.br/corregedoriacnj/justica-aberta/) | Que cartório ficou com o acervo de outro | conferido |
+| [ViaCEP](https://viacep.com.br) | As ruas com o sobrenome da família, em cada cidade. A lei que deu o nome costuma vir com uma biografia. [Passo a passo](#viacep-a-rua-com-o-sobrenome-da-família) | testado em 28/12/2026. Grátis, sem login |
+
+### ViaCEP: a rua com o sobrenome da família
+Serve para achar parente que virou nome de rua, no começo da pesquisa ou quando o ramo travou. O [ViaCEP](https://viacep.com.br) lista as ruas de uma cidade que têm CEP próprio.
+
+1. Abra `https://viacep.com.br/ws/UF/CIDADE/SOBRENOME/json/`, trocando o que está em maiúsculas. Cidade e sobrenome precisam de três letras ou mais. Espaço no nome vira `%20`.
+2. Repita com cada grafia do sobrenome e com as cidades vizinhas.
+3. Veio uma rua? Procure "denomina" e o nome dela no site da câmara municipal, ou peça a lei à câmara. A justificativa do projeto costuma contar quem foi a pessoa.
+4. Compare a biografia com o que a família conta.
+
+Exemplo inventado: `https://viacep.com.br/ws/SP/Vila%20do%20Cedro/Jatoba/json/` traz a Rua Bento Jatobá. A justificativa da lei diz que ele era ferreiro, filho de Rita Curió, e chegou em 1902.
+
+*Engana* em cidade pequena com um CEP só: volta zero mesmo tendo a rua. A busca acha pedaço de palavra, e "Silva" traz também "Silvana". Quem dá nome à rua pode ser só do mesmo sobrenome. A justificativa pode citar gente viva: não copie esses dados.
+
+Testado em 28/12/2026. Um sobrenome raro, numa cidade média, trouxe 5 ruas e praças. Um sobrenome comum trouxe 50, que é o limite de cada busca. Dica de [pedronalis](https://github.com/pedronalis), no [PR 174](https://github.com/jotage0410/genealogia-brasil/pull/174).
+
+### O projeto de lei que deu o nome à rua
+A lei diz o número, a data e o vereador. O **projeto** traz a justificativa, com a biografia do homenageado: nascimento, pais, cônjuge, ofício, morte e, às vezes, a certidão de óbito anexa.
+
+1. Veja que sistema a câmara usa. O SAPL tem endereço como `sapl.CIDADE.sp.leg.br` e consulta aberta, sem login. No fim dele, escreva `/api/norma/normajuridica/?ementa__icontains=SOBRENOME` para as leis e `/api/materia/materialegislativa/?ementa__icontains=SOBRENOME` para os projetos.
+2. No SIAVE, abra o menu Proposituras e use o campo Assunto. O processo traz os anexos e o projeto, com a justificativa.
+3. Não sabe a cidade? O [legislacaodigital.com.br](https://legislacaodigital.com.br) procura no texto das leis de muitas.
+4. Em Campinas, a biografia da rua também está no [Centro de Memória da Unicamp](sao-paulo.md).
+
+Exemplo inventado: "Rua João Jatobá" leva a uma lei de 2015, e o projeto diz "nasceu em 1931, filho de Pedro Jatobá e Maria Imbuia, comerciante".
+
+*Engana* porque projeto de antes de 2000 quase nunca está digitalizado: só a ementa e a tramitação. A lei sozinha não traz biografia, e o mesmo sobrenome em outra cidade costuma ser outra família. A justificativa pode citar gente viva: não copie esses dados. Testado em 28/12/2026 em duas câmaras do interior de São Paulo, uma de cada sistema. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
+
+### Brasil: Nunca Mais: do quadro ao depoimento
+Os processos estão resumidos no [BNM Digital](https://bnmdigital.mpf.mp.br), do Ministério Público Federal. Ele estava fora do ar em 28/12/2026. Dá para fazer o caminho sem ele:
+
+1. No Tomo II, vol. 3 ([04.pdf](https://www.marxists.org/portugues/tematica/livros/nunca/04.pdf)), os quadros listam agentes e órgãos citados. Cada linha traz o lugar, o ano, o **número do denunciante** e o **número do processo** (BNM).
+2. O Tomo V tem os trechos dos depoimentos: "A Tortura" e "As Torturas", vols. 1 a 3 ([07.pdf](https://www.marxists.org/portugues/tematica/livros/nunca/07.pdf), [08.pdf](https://www.marxists.org/portugues/tematica/livros/nunca/08.pdf), [09.pdf](https://www.marxists.org/portugues/tematica/livros/nunca/09.pdf)). O vol. 1 tem a lista numerada dos denunciantes: ache ali o nome que corresponde ao número.
+3. Procure esse nome nos vols. 2 e 3. Cada trecho vem com profissão, idade, ano, lugar, número da apelação no Superior Tribunal Militar, volume e folhas.
+4. O resumo do processo ainda pode ser lido no [Internet Archive](https://web.archive.org/web/2020/http://bnmdigital.mpf.mp.br/): no nosso teste, o endereço tinha a forma `bnmdigital.mpf.mp.br/sumarios/PASTA/NUMERO.html`.
+
+Os PDFs são imagem: passe pela leitura automática (`ferramentas/pdf_texto.py`) e procure o número.
+
+**Exemplo inventado:** o quadro cita um agente "Bento", denunciante 9999, processo BNM 123. Na lista do vol. 1, o 9999 é Rita Curió. No vol. 3 está o trecho do depoimento dela, e o resumo do BNM 123 dá a organização, os acusados e as datas.
+
+**Quando engana:** a leitura automática erra número (no teste, trocou um dígito do número da apelação): confira na imagem. Agente aparece muitas vezes por apelido ou codinome, sem sobrenome: nome igual não é a mesma pessoa. Muita gente citada ali está viva, e os trechos contam tortura: não pesquise quem está vivo nem publique o que leu. Testado em 28/12/2026 com um caso, do quadro até o depoimento, conferido na imagem. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
 
 ## Escravidão
 
 | Fonte | Para quê | Situação |
 |---|---|---|
-| [Slave Societies Digital Archive](https://archive.slavesocieties.org/?collection=brazil) | Livros de igreja fotografados | conferido |
+| [Slave Societies Digital Archive](https://archive.slavesocieties.org/?collection=brazil) | Livros de igreja e inventários fotografados; serve de espelho aberto do EAP627 de São João do Cariri-PB, sem verificação humana. Detalhes no [guia da Paraíba](paraiba.md) | usado |
 | [Cartas de alforria da Bahia](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LIIZXU) | Planilha, 1800 a 1850 | não testado: o site pediu verificação |
 | [Slave Voyages](https://www.slavevoyages.org) | Viagens do tráfico | conferido |
 
@@ -57,7 +133,7 @@ Lista própria em [metodos/11-imigrantes.md](../metodos/11-imigrantes.md).
 ## Listas de moradores
 - São Paulo: [Maços de População](https://web.arquivoestado.sp.gov.br/web/digitalizado/textual/macos_populacao), 1765 a 1866, parte digitalizada. Casa por casa, com nome, idade, parentesco, cor e ocupação.
 - Minas Gerais: listas nominativas da década de 1830, estudadas pela UFMG (Cedeplar). O endereço da base não abriu no dia da conferência. Há transcrição de 351 lugares no Minhas Origens: veja o [guia de Minas](minas-gerais.md).
-- Recenseamento de 1920: donos de estabelecimentos rurais, por município. Impresso em volumes por estado. Os quatro de Minas estão em PDF pesquisável no IBGE: veja o [guia de Minas](minas-gerais.md).
+- Recenseamento de 1920: donos de estabelecimentos rurais, por município. Impresso em volumes por estado. Os quatro de Minas estão em PDF pesquisável no IBGE: veja o [guia de Minas](minas-gerais.md). O do Estado do Rio também está lá, só como imagem: veja o [guia do Rio](rio-de-janeiro.md). Também há os de [Santa Catarina](santa-catarina.md), [Rio Grande do Sul](rio-grande-do-sul.md), [Rio Grande do Norte](rio-grande-do-norte.md), [Paraíba](paraiba.md), [Pernambuco](pernambuco.md#agreste-donos-de-terra-em-1920) e [Alagoas](alagoas.md).
 
 ## Sites pagos
 MyHeritage, Ancestry e Geneall têm árvores de outras famílias e alguns índices. Olhe o catálogo do Brasil antes de pagar: boa parte é cópia do índice de outro site. Trate como pista.

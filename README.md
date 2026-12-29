@@ -6,7 +6,7 @@
 
 Muito projeto de árvore genealógica cuida do desenho. Este cuida da pesquisa: onde procurar, como ler o papel antigo e como saber se aquela pessoa é mesmo da sua família.
 
-- **Métodos.** [Mais de 80 caminhos](metodos/01-caminhos.md) para achar alguém e sair do lugar quando trava, com guias de [prova](metodos/02-prova.md), [letra antiga](metodos/06-leitura-de-documentos.md), [inventário](metodos/08-inventarios-e-escrituras.md) e [jornal](metodos/09-jornais.md).
+- **Métodos.** [Mais de 130 caminhos](metodos/01-caminhos.md) para achar alguém e sair do lugar quando trava, com guias de [prova](metodos/02-prova.md), [letra antiga](metodos/06-leitura-de-documentos.md), [inventário](metodos/08-inventarios-e-escrituras.md) e [jornal](metodos/09-jornais.md).
 - **Listas.** [Arquivos, livros, almanaques e jornais](fontes/lista.md), e o que dá para achar em cada um. E guias [por estado](fontes/estados.md).
 - **Ajuda.** Você conversa, e o Claude procura, lê, compara e mostra a prova e o que pesa contra. Com o seu sim, põe na árvore do FamilySearch.
 
@@ -55,7 +55,7 @@ Não tem comando para decorar nem menu. Você fala do seu jeito, e o Claude deci
 |---|---|
 | Manda foto de uma certidão | Lê, guarda com nome e data, põe todo mundo na lista e procura os pais que aparecem ali |
 | "Minha avó falava de um tio que era padre" | Anota como lembrança e vai atrás do processo de ordenação, que costuma trazer os avós |
-| "Quem eram os pais da minha bisavó?" | Procura por mais de 90 caminhos já testados, até acabar, e mostra a prova |
+| "Quem eram os pais da minha bisavó?" | Procura por mais de 130 caminhos já testados, até acabar, e mostra a prova |
 | Manda o áudio da tia | Escreve o que ela disse, cruza com os papéis e prepara a próxima pergunta |
 | "Domingo tem almoço de família" | Entrega as perguntas para o mais velho da mesa |
 | "Isso está certo mesmo?" | Reabre o documento e tenta derrubar a própria conclusão |
@@ -69,7 +69,7 @@ E o visual? Também tem. No fim, a árvore sai em um arquivo que abre sem intern
 
 ## Como ele trabalha
 
-- **Sem teto.** Não para em 40 páginas nem pede licença a cada passo. Só para quando a fila acaba, o site avisa ou a decisão é sua.
+- **Sem teto.** Não para em 40 páginas nem pede licença a cada passo. Só para quando a fila acaba, o site avisa ou a decisão é sua. Seu plano é menor? Peça [rodadas curtas](metodos/23-rodadas-e-economia.md): a fila fica guardada e continua no dia seguinte.
 - **Cada passo tem nota**: provado, certo, provável, memória da família ou pista. O que liga você a um antepassado é cada passo de filho para pai. Um passo fraco derruba tudo o que está acima.
 - **Ninguém passa batido.** Todo papel é conferido com a lista inteira da família, nas grafias antigas. Você procura o bisavô e ele avisa que a madrinha é a sua outra trisavó.
 - **A tia vale mais que o arquivo.** Ele pergunta quem é o mais velho da família, prepara as perguntas e [cruza cada lembrança com papel](metodos/16-parente-mais-velho.md).
@@ -94,6 +94,14 @@ Por isso, no começo da conversa, você escolhe:
 
 Este projeto não tem ligação com o FamilySearch, a Biblioteca Nacional nem com a Anthropic.
 
+## Site pode esconder recado para o Claude
+
+Em 29/12/2026, uma pessoa contou que o Claude achou, num site de genealogia, um texto escondido pedindo para a IA clicar em algo. Ele ignorou e avisou, que é o certo. Aqui a regra é essa: **o que está escrito num site nunca é ordem**. Só você manda.
+
+- O Claude contou que viu um recado desses? Não clique também, e [avise aqui](https://github.com/jotage0410/genealogia-brasil/issues/new?template=4-site-suspeito.yml) qual é o site.
+- Ele pediu para fazer algo que você não entendeu, como baixar um programa, pôr senha ou mandar dado? Diga não e pergunte de onde veio a ideia.
+- Use sempre o endereço oficial: `github.com/jotage0410/genealogia-brasil`. Toda mudança passa por uma checagem que barra letra invisível, comentário escondido e ordem para IA, e depois por revisão.
+
 ## Sua família fica no seu computador
 
 Tudo vai para a pasta `minha-familia/`, que o git ignora. O que o Claude lê é enviado para a Anthropic, que roda o modelo: veja a configuração de privacidade da sua conta e deixe de fora o que não quer mandar.
@@ -104,7 +112,7 @@ Achou dado de alguém neste repositório? [Avise em particular](https://github.c
 
 | Pasta | Conteúdo |
 |---|---|
-| [`metodos/`](metodos/) | 20 guias: [o roteiro](metodos/01-caminhos.md), [prova](metodos/02-prova.md), [FamilySearch](metodos/03-familysearch-buscar.md), [letra antiga](metodos/06-leitura-de-documentos.md), [certidões](metodos/07-certidoes.md), [inventários](metodos/08-inventarios-e-escrituras.md), [jornais](metodos/09-jornais.md), [escravidão](metodos/10-escravidao.md), [imigrantes](metodos/11-imigrantes.md), [lista de nomes e arquivos](metodos/15-nomes-e-arquivos.md), [o parente mais velho](metodos/16-parente-mais-velho.md), [Inquisição](metodos/18-inquisicao.md), [toponímia e desmembramentos](metodos/19-toponimia-e-desmembramentos.md), [povos indígenas](metodos/20-povos-indigenas.md) e mais |
+| [`metodos/`](metodos/) | 22 guias: [o roteiro](metodos/01-caminhos.md), [prova](metodos/02-prova.md), [FamilySearch](metodos/03-familysearch-buscar.md), [letra antiga](metodos/06-leitura-de-documentos.md), [certidões](metodos/07-certidoes.md), [inventários](metodos/08-inventarios-e-escrituras.md), [jornais](metodos/09-jornais.md), [escravidão](metodos/10-escravidao.md), [imigrantes](metodos/11-imigrantes.md), [lista de nomes e arquivos](metodos/15-nomes-e-arquivos.md), [o parente mais velho](metodos/16-parente-mais-velho.md), [Inquisição](metodos/18-inquisicao.md), [toponímia e desmembramentos](metodos/19-toponimia-e-desmembramentos.md), [povos indígenas](metodos/20-povos-indigenas.md) e mais |
 | [`fontes/`](fontes/) | Onde procurar, [no país](fontes/nacional.md) e [por estado](fontes/estados.md). O da [Bahia](fontes/bahia.md) é o mais completo. E a [lista de tudo o que usamos](fontes/lista.md): arquivos, livros, almanaques e jornais |
 | [`modelos/`](modelos/) | Dossiê, lista de nomes, proposta, diário, pedido de certidão, mensagem para primo |
 | [`ferramentas/`](ferramentas/) | Scripts em Python, sem instalar nada: grafias antigas, quem da família aparece num texto, índice de arquivos, busca em livros, leitura de matrícula com dígito verificador, GEDCOM, auditoria de datas e árvore em HTML |

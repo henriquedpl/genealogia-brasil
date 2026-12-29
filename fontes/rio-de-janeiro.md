@@ -1,6 +1,6 @@
 # Rio de Janeiro
 
-Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados via HTTP em 27/12/2026; fontes com login, verificação humana ou busca interativa estão marcadas na coluna Controle.
+Quem conferiu e quando: brunomartinsmv, dezembro de 2026. O recenseamento de 1920, a Genealogia Fluminense e os avisos sobre Itaperuna e Bom Jesus do Itabapoana são de [rodrigoleonessa](https://github.com/rodrigoleonessa), em 27/12/2026. Endereços verificados via HTTP em 27/12/2026; fontes com login, verificação humana ou busca interativa estão marcadas na coluna Controle.
 
 ## Pela internet
 
@@ -8,12 +8,52 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados
 |---|---|---|---|
 | [Arquivo Público do Estado do Rio de Janeiro (APERJ)](https://www.aperj.rj.gov.br) | Acervos do governo estadual/provincial (Niterói e interior fluminense), polícias políticas, terras e fundos privados | Grátis. Lembre que o APERJ cobre a antiga Província/Estado do Rio; papéis da antiga Corte e Distrito Federal costumam estar no Arquivo Nacional ou no AGCRJ | endereço abriu em 27/12/2026; falta busca de controle |
 | [SIAN, Arquivo Nacional](https://sian.an.gov.br) | Entrada de estrangeiros (1875 a 1987), processos de naturalização, patentes, sesmarias e fundos federais e da Corte | Grátis, exige cadastro simples no site. Veja também o guia [imigrantes](../metodos/11-imigrantes.md) | endereço abriu em 27/12/2026; pede cadastro/verificação |
+| [Hospedaria da Ilha das Flores](https://www.familysearch.org/pt/search/catalog/379918), no FamilySearch, filme 4109539 | Entrada e saída de quem dormiu na hospedaria de imigrantes do Rio. São três livros no mesmo filme. O segundo acaba na imagem 362, com entradas que parecem de 1917 ou 1918. O terceiro começa na imagem 370, com saídas de janeiro de 1920, antes do que diz o catálogo | Conta grátis. Folheie pela imagem, sem contar com a busca por nome. Exemplo inventado: Bento Jatobá chegou em março de 1919. Nenhum dos três livros parece cobrir esse mês, então não o achar ali não quer dizer nada. Quem tinha parente à espera não dormia lá e não aparece | imagens 362, 363, 366, 367 e 370 a 382 vistas a olho em 28/12/2026. As folhas de janeiro de 1920 estão rasgadas e trazem quase só famílias do Nordeste. O resto não foi lido. Dica de [eloynunes](https://github.com/eloynunes), no [PR 156](https://github.com/jotage0410/genealogia-brasil/pull/156) |
 | [Bases de Dados do Arquivo Nacional](https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases) | Acervo Judiciário do Rio (inventários, casamentos, coleção "Escravos"), Ofícios de Notas do Rio e "Movimentação de Portugueses no Brasil" (1808 a 1842, 64 mil registros) | Grátis, mas algumas bases ficam intermitentemente fora do ar. Se uma base não abrir, volte outro dia e anote no diário de buscas | página de lista abriu em 27/12/2026; falta controle individual nas bases |
 | FamilySearch, Igreja Católica (1616 a 2017) e Registro Civil do Rio de Janeiro (1804 a 2013) | Batismos, casamentos, óbitos paroquiais e livros de cartório da capital e de municípios fluminenses | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). Na capital, muitos cartórios antigos foram divididos em circunscrições (1ª a 14ª); busque também por freguesia (Candelária, Sacramento, Santana, São José, Glória, Engenho Velho, Inhaúma, Campo Grande) | exige login no navegador; não testado aqui |
 | [Hemeroteca Digital Brasileira](https://memoria.bn.gov.br/hdb/uf.aspx), Biblioteca Nacional | A maior coleção de jornais do país: *Jornal do Commercio*, *Gazeta de Notícias*, *Correio da Manhã*, *O Paiz*, *Diário do Rio de Janeiro* e folhas do interior (Campos, Niterói, Petrópolis, Vassouras, Barra Mansa) | Grátis no navegador; pede código de verificação ao abrir páginas. Jornais do Rio publicavam atos do governo imperial e federal para o Brasil inteiro | usado em pesquisas anteriores; exige navegador e código |
 | [Almanak Laemmert](https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=313394), na Hemeroteca | Endereços, profissões, firmas, médicos, militares, fazendeiros e cargos públicos da Corte, da Província do Rio e de todo o Império (1844 em diante) | Grátis no navegador, com código de verificação. Excelente para achar rua, profissão e vizinhos na capital e no Vale do Paraíba | usado em pesquisas anteriores (1908 a 1911) |
 | *Primeiras famílias do Rio de Janeiro*, Carlos Rheingantz ([vol. I](https://archive.org/details/primeiras-familias-do-rj-volume-i)), Internet Archive | Famílias da cidade do Rio nos séculos 16 e 17 | Grátis, PDF baixável. Obra genealógica clássica: use como pista e confirme nos livros de igreja | pesquisado em [lista.md](lista.md) |
 | [Projeto Resgate (Capitania do Rio de Janeiro)](https://resgate.bn.gov.br), BN / AHU | Correspondência colonial, patentes, sesmarias e requerimentos no Arquivo Histórico Ultramarino | Grátis no navegador; pode pedir verificação humana | conferido em 26/12/2026; falta controle |
+| [Recenseamento de 1920, donos de terra do Estado do Rio](https://biblioteca.ibge.gov.br/visualizacao/livros/liv17716.pdf), na Biblioteca do IBGE | Nome do dono e nome da fazenda, do sítio ou do lugar, município por município, em 1º de setembro de 1920. Não inclui a capital, que era Distrito Federal | Grátis, sem login. PDF com mais de 120 MB e **só imagem**: a busca de palavras não funciona. Veja no índice a página do município; no teste, a página do arquivo era a do livro mais 3. A lista não está em ordem alfabética, então leia inteira. "Herdeiros de" quer dizer dono morto: pode haver inventário. Leve o nome da fazenda para o [texto completo do FamilySearch](../metodos/03-familysearch-buscar.md#o-que-mais-rende) | testado em 27/12/2026: seis municípios do interior, cinco lidos inteiros. Um sobrenome apareceu no município vizinho ao que se procurava, e o nome da fazenda levou a um inventário |
+| [Genealogia Fluminense](http://www.marcopolo.pro.br/genealogia1/paginas/publ_rj.shtml), site de Marco Polo T. Dutra P. Silva | Famílias por região: Grande Rio, sul, serra, norte e lagos. Traz [povoadores da serra](http://www.marcopolo.pro.br/genealogia1/paginas/cantagalo_familias.shtml), de Lênio Luiz Richa (Cantagalo, Nova Friburgo, Duas Barras e vizinhos), e famílias de Itaperuna e Itaocara | Grátis, sem login. Abra a região, escolha o sobrenome e procure o nome na página inteira: genro e padrinho aparecem na página de outra família | testado em 27/12/2026: 43 páginas de Cantagalo, da serra e de Itaperuna. É trabalho de pesquisador, não o registro: vale como pista |
+
+### São João da Barra: inventários na busca por texto
+O registro civil e os livros de igreja de São João da Barra não têm índice por nome no FamilySearch. Os inventários da comarca têm outro caminho: estão nas coleções de inventários do Rio de Janeiro (*Probate Records* e *Probate Estate Case Files*, de 1891 a 1946) e entram na busca por texto completo.
+
+1. No [texto completo](https://www.familysearch.org/search/full-text/), com conta grátis, escreva o sobrenome composto entre aspas. Sem as aspas vem gente demais.
+2. Use o lugar "São João da Barra, Rio de Janeiro, Brasil". Depois repita sem lugar e com a cidade vizinha maior: o filtro segue o lugar do filme, que pode não ser o do fato.
+3. Leia o processo inteiro. O inventário traz viúva ou viúvo, filhos com idade e estado civil, netos de filho morto, bens e partilha.
+4. Olhe também as páginas de jornal oficial presas no meio: há edital que chama herdeiro, edital de casamento e lista de jurados.
+
+Exemplo inventado: `"Jatobá Curió"` com o lugar traz um inventário de 1937 com os dez filhos de Bento, idade por idade.
+
+*Engana* porque a leitura automática erra muito em letra à mão, e nem todo livro da comarca foi fotografado. Testado em 28/12/2026: um sobrenome raro trouxe 22 resultados em cinco coleções, todos da comarca, e um inventário com dez herdeiros. Dica de [FellipeMAF](https://github.com/FellipeMAF), na issue [195](https://github.com/jotage0410/genealogia-brasil/issues/195).
+
+### Niterói: índices de óbitos por livro, de 1930 a 1946
+Serve para achar um óbito que a busca por nome não traz, sem folhear o livro inteiro. São índices à mão de um dos cartórios de Niterói, de março de 1930 a outubro de 1946, com falha em 1945.
+
+1. Abra a [coleção do registro civil do Rio de Janeiro](https://www.familysearch.org/search/collection/1582573), com conta grátis. Escolha folhear as imagens, depois Niterói e, de novo, Niterói.
+2. Abra o "Índice de Óbitos" do período e vá à letra do **primeiro nome**. As letras ficam na margem direita.
+3. Cada linha traz o nome, às vezes o pai ou a mãe, e a folha. Abra o livro de óbitos do mesmo período nessa folha.
+
+Exemplo inventado: Bento Jatobá morreu em 1931. No índice de 1931, letra B, está "folha 40".
+
+*Engana* porque a cidade tem outros cartórios, e a mesma letra pode continuar depois de outra. Há também um "Índice de Óbitos 1889-1988", datilografado, com parte das imagens fechada. Visto em 28/12/2026 na letra J de três índices; o nome procurado não estava, e falta testar com um óbito que se sabe estar lá. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [198](https://github.com/jotage0410/genealogia-brasil/issues/198).
+
+### Paracambi: livros de dois municípios na mesma pasta
+Paracambi virou município em 1960, juntando o 7º distrito de Vassouras (Tairetá) e o 3º de Itaguaí ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/paracambi.pdf)). A pasta da cidade no FamilySearch guarda livros dos dois lados, sem avisar: nascimentos até agosto de 1932, óbitos até agosto de 1933 e casamentos de 1929 a 1936.
+
+1. Abra uma folha e leia o começo de um termo. Ele diz "sétimo distrito" de Vassouras ou "terceiro distrito" de Itaguaí.
+2. Anote o distrito junto com livro, folha e termo.
+3. A sua referência é de um distrito e o livro do site é do outro? O registro não está ali. Peça a certidão e diga o distrito antigo.
+4. Leia a margem do nascimento dos noivos: ela pode dizer com quem a pessoa casou, a data, o livro e a folha.
+
+Exemplo inventado: a margem do nascimento de Rita Curió, no distrito de Vassouras, diz que ela casou "neste distrito", livro 5, folha 80. O livro de casamentos do site é do distrito de Itaguaí. Não adianta folhear: peça a certidão.
+
+*Engana* porque a lista de livros pode crescer: confira de novo antes de pagar. Lido em 29/12/2026: o livro de nascimentos aberto é de Vassouras, e o de casamentos, de Itaguaí. De qual lado são os óbitos, falta ver. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [202](https://github.com/jotage0410/genealogia-brasil/issues/202).
+
+**Batismos: o livro "1930 a 1950" é de outra paróquia.** Na lista de Paracambi há um item com esses anos (filme 004594563, item 29), mas as páginas são de Santo Antônio de Jacutinga, da região de [Nova Iguaçu](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/novaiguacu.pdf). Os batismos de Paracambi que foram vistos param por volta de dezembro de 1927. Leia o começo de um assento antes de folhear: ele diz a paróquia. Exemplo inventado: Rita Curió nasceu em Paracambi em 1940 e não está nesse livro. Isso não prova nada: pergunte na paróquia. Vistos os itens 1, 3 e 29 em 29/12/2026. A lista do site pode mudar. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [229](https://github.com/jotage0410/genealogia-brasil/issues/229).
 
 ## Presencial
 
@@ -32,9 +72,12 @@ Na capital, a **Cúria Metropolitana do Rio de Janeiro** concentra livros antigo
 ## Cuidados daqui
 
 - **Corte/Distrito Federal/Guanabara vs. Província/Estado do Rio:** de 1834 a 1975 a cidade do Rio e o estado do Rio tiveram governos separados (Município Neutro, depois Distrito Federal, depois Estado da Guanabara até 1975). Um processo da capital raramente está no APERJ; procure no Arquivo Nacional, no AGCRJ ou no TJRJ.
-- **Cartões de imigração do Rio (1900 a 1980) no FamilySearch** estão com restrição de imagem e resultados ocultos (veja [imigrantes](../metodos/11-imigrantes.md)). Não confie em zero ali; vá pelas listas de passageiros no SIAN e pela relação de vapores.
+- **Cartões de imigração do Rio (1900 a 1980) no FamilySearch** estão com restrição de imagem e resultados ocultos (veja [imigrantes](../metodos/11-imigrantes.md)). Não confie em zero ali; vá pelas listas de passageiros no SIAN. A relação de vapores, citada em imigrantes, abria vazia em 27 e 28/12/2026.
 - **Circunscrições de cartório na capital:** registros civis da cidade do Rio eram divididos em pretorias/circunscrições que mudaram de número e limites ao longo do século 20. Um nascimento "no Rio de Janeiro" pode estar em qualquer uma delas; o endereço no óbito ou no almanaque ajuda a descobrir qual circunscrição atendia aquela rua.
 - **Vale do Paraíba e Baixada:** muitos municípios antigos do café (Vassouras, Valença, Barra Mansa, Paraíba do Sul, Campos, Cantagalo, Nova Friburgo) tiveram intensa imigração suíça, alemã, portuguesa e italiana, além de grande população escravizada nos inventários locais.
+- **Recenseamento de 1920:** só mostra quem era dono naquele dia. Quem vendeu antes, comprou depois, arrendava ou era empregado não aparece. Não traz pais nem idade. Confira de que município o distrito era em 1920 e leia também os vizinhos.
+- **Bom Jesus do Itabapoana não está no FamilySearch** (catálogo e imagens vistos em 27/12/2026). O lugar foi distrito de Itaperuna até [dezembro de 1938](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/bomjesusdoitabapoana.pdf), mas os 161 livros de cartório de [Itaperuna](https://www.familysearch.org/pt/search/catalog/963252), de 1889 a 2000, são da sede, de Penha, Itajara e Boaventura. O zero na busca não quer dizer que a pessoa não nasceu ali. Procure o óbito e o casamento dos filhos nas cidades para onde a família foi, que dizem os pais, e depois peça a certidão ao cartório de Bom Jesus.
+- **São José do Avahy** (ou Avaí) é [Itaperuna](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/itaperuna.pdf), e não Bom Jesus. O nome aparece em papel do fim do século 19.
 
 ## Não serviu
 

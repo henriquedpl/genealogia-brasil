@@ -38,6 +38,29 @@ class Base(unittest.TestCase):
         return pagina, dados_de(pagina), avisos, conta
 
 
+class OutraArvore(Base):
+    def link(self, v, sem_vivos=False):
+        self.grava(pessoas=[{'pos': 1, 'nome': 'Rita Curió', 'nivel': 'certo', 'morte': {'ano': 1950}}], familia={'outra_arvore': v})
+        _, d, avisos, _ = self.monta(sem_vivos)
+        return d['familia']['outra_arvore'], [a for a in avisos if 'outra_arvore' in a]
+
+    def test_leva_para_a_outra_pagina(self):
+        v = {'arquivo': 'arvore-de-sangue.html', 'nome': 'Família de sangue'}
+        self.assertEqual(self.link(v), (v, []))
+
+    def test_sem_vivos_nunca_leva_para_a_pagina_com_nomes(self):
+        for arq in ('arvore-de-sangue.html', 'arvore-de-sangue-sem-vivos.html'):
+            self.assertEqual(self.link({'arquivo': arq, 'nome': 'Família de sangue'}, True)[0]['arquivo'], 'arvore-de-sangue-sem-vivos.html')
+
+    def test_so_vale_arquivo_da_mesma_pasta(self):
+        for arq in ('https://exemplo.com/a.html', '../a.html', 'pasta/a.html', 'javascript:alert(1)', '.html', '', None):
+            link, avisos = self.link({'arquivo': arq, 'nome': 'Família de sangue'})
+            self.assertIsNone(link, arq)
+            self.assertEqual(len(avisos), 1, arq)
+        self.assertIsNone(self.link('arvore.html')[0])
+        self.assertEqual(self.link(None), (None, []))
+
+
 class Exemplo(Base):
     def setUp(self):
         super().setUp()
@@ -191,6 +214,29 @@ class Vivos(Base):
         rita, bento = d['pessoas'][1]['irmaos']
         self.assertEqual((rita['nome'], rita['filhos'][0]['nome']), (monta.ESCONDIDO, monta.ESCONDIDO))
         self.assertEqual((bento['nome'], bento['nota']), ('Bento Sabiá', 'Morava com uma pessoa viva.'))
+
+
+class Descendentes(Base):
+    """Cônjuge e filhos da pessoa da posição 1."""
+    def grava_familia(self):
+        self.grava(pessoas={'pessoas': [{'pos': 1, 'nome': 'Clara Sabiá', 'sexo': 'F', 'vivo': True,
+            'conjuge': [{'nome': 'Otávio Curió', 'sexo': 'M', 'vivo': True, 'nasc': '03/04/1980'}],
+            'filhos': [{'nome': 'Lia Curió', 'sexo': 'F', 'vivo': True, 'nasc': '05/06/2012'}]}]})
+
+    def test_entram_so_com_nome_e_sexo(self):
+        self.grava_familia()
+        pagina, d, _, _ = self.monta()
+        eu = d['pessoas'][0]
+        self.assertEqual(eu['conjuge'], [{'nome': 'Otávio Curió', 'sexo': 'M', 'nivel': 'certo', 'vivo': True}])
+        self.assertEqual(eu['filhos'], [{'nome': 'Lia Curió', 'sexo': 'F', 'nivel': 'certo', 'vivo': True}])
+        self.assertNotIn('05/06/2012', pagina)
+
+    def test_sem_vivos_nao_vazam(self):
+        self.grava_familia()
+        _, d, _, _ = self.monta(sem_vivos=True)
+        eu = d['pessoas'][0]
+        self.assertEqual([x['nome'] for x in eu['conjuge'] + eu['filhos']], ['Pessoa viva', 'Pessoa viva'])
+        self.assertNotIn('Curió', json.dumps(d, ensure_ascii=False))
 
 
 class SemNomes(Base):

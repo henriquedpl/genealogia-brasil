@@ -16,6 +16,18 @@
 
 **Era rico?** Compare com os outros inventários do mesmo livro. A parte de cada filho, vezes o número de filhos, vezes dois, dá perto do total do casal.
 
+### O tio que morreu solteiro
+Sem filhos e sem pais vivos, os herdeiros costumam ser os irmãos e os **sobrinhos**. O inventário lista cada um, diz de quem é filho e às vezes dá a idade, o lugar onde mora e com quem casou. Serve quando o registro do seu antepassado não diz os pais.
+
+1. Procure no [texto completo](03-familysearch-buscar.md#as-quatro-buscas) o nome dos irmãos do pai ou da mãe, e não só o do antepassado.
+2. Achou o inventário? Vá à lista de herdeiros.
+3. Leia as certidões do oficial de justiça: elas dizem para onde foi quem já não morava na cidade.
+4. Siga até a última folha. Partilha, leilão e briga entre herdeiros vêm depois da lista.
+
+Exemplo inventado: Quirino Jatobá morreu solteiro. O inventário lista cinco sobrinhos, e uma delas é Rita, "filha do finado Simão Jatobá". Nenhum registro civil dela trazia o pai.
+
+*Engana* porque o título e o ano no catálogo podem estar errados: uma divisão de terras de 1900 estava guardada como habilitação de casamento de 1881 a 1899. Testado em 27/12/2026, num inventário de 1913 do interior de Minas. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 64](https://github.com/jotage0410/genealogia-brasil/pull/64).
+
 ## Portugal e Angola, o que veio junto com a herança
 
 Se a família tinha vínculos com Portugal, vale procurar um **processo de imposto sucessório** em Lisboa, mesmo que a morte tenha ocorrido em Angola. Para provar quem herdava, a família podia juntar traslados, cópias de assentos feitas a partir dos livros.
@@ -42,13 +54,63 @@ O índice costuma dar livro e folha. A data final é, muitas vezes, a da morte: 
 - A folha pode ter dois números, a tinta e a lápis. Não achou? Olhe as vizinhas.
 - Cada imagem é um lado da folha. Abra uma no meio, leia o número e calcule.
 
+### Escritura de lugar sem livro: procure dentro dos processos da comarca
+Serve quando o distrito não tem nenhum livro de igreja nem de cartório no FamilySearch, no começo do século 20. Quem vendeu terra, recebeu doação ou passou procuração aparece copiado dentro de um processo do fórum da comarca, mesmo sem ser herdeiro. O traslado traz os nomes inteiros, quem é marido de quem, quem é pai de quem e onde cada um mora.
+
+1. Descubra a que comarca o distrito pertencia na época. O próprio papel costuma dizer: "neste districto de ..., comarca de ...".
+2. No [texto completo](https://www.familysearch.org/search/full-text) (pede login), com o filtro do estado, ponha o nome antigo do distrito entre aspas e um sobrenome composto da família: `+"Nome do Distrito" +"Sobrenome Composto"`.
+3. Teste a grafia antiga do lugar ("Braz" e "Brás") e o nome de santo do distrito, que muda.
+4. Abra o processo e leia as páginas vizinhas: o começo da escritura (quem vende e quem compra), o meio (de onde veio a terra) e o fim (testemunhas e quem assinou "a rogo").
+5. O painel de transcrição às vezes não muda quando você clica na miniatura. Digite o número da imagem na caixa e aperte Enter.
+
+**Exemplo inventado:** o povoado do Ipê não tem livro no site. A busca `+"Ipê" +"Jatobá Curió"` traz um inventário de outra cidade, catalogado como de 1919. Dentro dele há uma escritura de 1924, lavrada no Ipê, em que Bento Jatobá e a mulher Rosa Curió vendem uma terra "havida por doação de seus pais e sogros Simão Jatobá e Ana Curió". Os quatro agora têm papel, com lugar e ano.
+
+*Testado em 29/12/2026* num distrito da Zona da Mata mineira sem nenhum livro no catálogo: a busca do nome do distrito com um sobrenome composto trouxe três processos. Num deles havia uma escritura de 1924 com o casal, os pais e sogros e os compradores. Outra busca achou uma procuração de 1914 de um distrito vizinho, guardada na mesma comarca.
+
+*Engana:* o processo vem catalogado com o nome e o ano do inventário, não da escritura (a de 1924 estava num inventário "de 1919"). Sobrenomes compostos comuns se repetem em famílias diferentes da mesma comarca. "Pais e sogros" não diz qual dos dois é o filho. A transcrição troca letras de nomes raros: o mesmo nome saiu de três jeitos na mesma escritura. Confira na imagem. Dica de [rafael1717y](https://github.com/rafael1717y), no [PR 255](https://github.com/jotage0410/genealogia-brasil/pull/255).
+
 ## Carta de liberdade
 É papel de família dos dois lados. Quem assina costuma dizer que é irmã, filho ou viúva do dono e cita o testamento. Guarde com respeito o nome de quem foi libertado: alguém pode estar procurando por essa pessoa.
+
+## Registro de imóveis
+Serve quando a família teve casa, sítio ou terreno e o inventário não aparece. A história de quem foi dono pode levar ao herdeiro, ao pai que deixou o bem e ao número do registro anterior. **É opcional:** a certidão é paga. Pergunte o preço antes.
+
+A [Lei 6.015, de 1973](https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm), lida em 28/12/2026, diz que:
+- ela vale desde 1º de janeiro de 1976 (art. 298). Daí em diante cada imóvel passa a ter uma ficha própria, a **matrícula**, aberta no primeiro registro (arts. 176 e 228);
+- o que é de antes está nos livros antigos, como os de **Transcrição**, e continua valendo (art. 295);
+- a matrícula traz o nome, o domicílio e a nacionalidade do dono e o número do registro anterior (art. 176);
+- **qualquer pessoa pode pedir certidão**, sem dizer o motivo (art. 17).
+
+Passo a passo:
+1. Descubra em que cartório de registro de imóveis o lugar era registrado na época. A cidade pode ter mudado (veja [toponímia](19-toponimia-e-desmembramentos.md)).
+2. Pergunte o preço e o que precisam para buscar: nome do dono, nome do sítio, rua, ano.
+3. Peça a certidão. Achou o registro anterior? Peça esse também, e vá subindo.
+4. Leia como o dono ganhou o bem. Herança costuma apontar para um inventário: procure por ele.
+
+Exemplo inventado: a certidão da casa de Rita Curió aponta um registro anterior, de 1949, em nome de Bento Curió, e diz que ela o recebeu por herança. O próximo passo é o inventário de Bento.
+
+*Engana* porque terra sem papel, posse e venda "de boca" não aparecem. O dono de hoje pode estar vivo: esse dado não se guarda nem se pesquisa.
+
+**Não testei** um pedido em cartório. Só li a lei. Quem pedir, conte quanto custou, quanto demorou e o que veio. Dica de [virgiliojr94](https://github.com/virgiliojr94), no [PR 111](https://github.com/jotage0410/genealogia-brasil/pull/111).
 
 ## Terras
 - **Registro paroquial de terras** (a partir de 1854, [Decreto 1.318](https://www.planalto.gov.br/ccivil_03/decreto/historicos/dim/dim1318.htm)): o dono declarava ao vigário o nome da terra e os vizinhos. Costuma estar no arquivo público ou no instituto de terras do estado.
 - **Sesmaria**: arquivo do estado, Arquivo Nacional e Projeto Resgate.
 - **Recenseamento de 1920**: lista de donos de estabelecimentos rurais por município, com o nome do sítio.
+
+### Como o dono adquiriu a terra
+Registro de terras não é só nome de sítio. A frase "havida por..." muitas vezes diz o parentesco: "herança de seu falecido pai", "meação por morte do marido", "por cabeça de sua mulher, no inventário do sogro".
+
+1. Ache o sítio ou o sobrenome.
+2. Leia **todas** as declarações do mesmo sítio, não só a do seu parente. Os herdeiros podem declarar em folhas e dias diferentes.
+3. Monte a família: quem herdou de quem, quem é a viúva, quem é genro.
+4. Há inventário citado? Vá atrás dele.
+
+Exemplo inventado: no sítio Lagoa, Rita Curió declara "herança de meu falecido pai Bento Jatobá". Caio Sabiá declara "por cabeça de minha mulher Ana, no inventário de Bento Jatobá". Rita e Ana são filhas de Bento, ele já tinha morrido e existe um inventário.
+
+Testado em 28/12/2026 no Piauí: no registro estadual de terras de um município (1898 e 1899), lido na imagem, as declarações de um mesmo sítio mostraram os filhos de um mesmo pai, a viúva e o inventário. No registro paroquial de 1854 a 1858, duas declarações diziam quem eram os avós.
+
+Engana: "compra" não diz parentesco, mesmo quando é entre parentes. Índice e relatório digitado podem trocar compra por herança: confira na imagem. Quem não registrou a terra não aparece. Dica de [virgiliojr94](https://github.com/virgiliojr94), no [PR 189](https://github.com/jotage0410/genealogia-brasil/pull/189).
 
 ## Padre na família
 Para se ordenar, o padre provava renda. Quase sempre há uma escritura em que um tio ou o pai dá terra a ele, e um processo em que a Igreja investigou pais e avós. Procure também entre sobrinhos e primos.

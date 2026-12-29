@@ -145,6 +145,7 @@ O que cada campo quer dizer:
 - `anos`: o resumo que aparece embaixo do nome. Formas que a página entende: `1901 a 1980`, `cerca de 1901 a 1980`, `nasceu em 1901`, `morreu em 1950`, `batizado em 1890`, `batizado em 1868, morreu em 1940`, `citado em 1900`, `1901, morreu bebê`.
 - `passo`: a prova da ligação entre a pessoa e o filho ou a filha. `por_que` diz como se sabe. `contra` diz o que pesa contra. `falta` diz o que procurar.
 - `fatos`: escreva no presente e comece pelo verbo, como "Nasce em", "É batizado em", "Casa com", "Mora em", "Vai para", "Morre em". As Datas e o Mapa usam essas palavras.
+- `conjuge` e `filhos`: só na posição 1. Listas com `nome`, `sexo` e `vivo`. Aparecem na vista Árvore.
 - `irmaos`: os irmãos da pessoa. Campos: `nome`, `sexo`, `vivo`, `anos`, `nivel`, `nota` e `filhos`. Meio-irmão leva `"lado": "pai"` ou `"lado": "mae"`. Em `par`, ponha o nome da outra mãe ou do outro pai, igual ao que está em `pares`.
 - `pares`: outras pessoas com quem o antepassado teve filhos. Campos: `nome`, `sexo`, `anos`, `nivel`, `por_que`, `contra`, `falta` e `historia`.
 - `irmaos_e_filhos`: outros parentes que só aparecem na ficha. Campos: `nome`, `relacao` e `nota`.
@@ -225,6 +226,8 @@ Opcional. Sem ele, a aba Histórias não aparece.
 }
 ```
 
+O botão "Copiar para o WhatsApp" leva a história inteira como texto, com negrito e itálico do WhatsApp, o que ainda não é certo e as fontes. Os links viram texto comum e as fotos ficam de fora. Com "Esconder vivos" ligado, o texto copiado também sai sem os nomes.
+
 `quem` diz quem aparece no alto da história. `liga` diz em que fichas ela aparece.
 
 Tipos de bloco:
@@ -249,7 +252,8 @@ Opcional. Sem ele, valem os padrões.
   "titulo": "Família Jequitibá",
   "ramos": { "4": { "nome": "Jequitibá e Jatobá" } },
   "fora": [10],
-  "nomes_curtos": { "17": "Firmina" }
+  "nomes_curtos": { "17": "Firmina" },
+  "outra_arvore": { "arquivo": "arvore-de-sangue.html", "nome": "Família de sangue" }
 }
 ```
 
@@ -257,10 +261,37 @@ Opcional. Sem ele, valem os padrões.
 - `ramos`: o nome de cada um dos quatro lados, nas posições 4, 5, 6 e 7. O padrão é o sobrenome.
 - `fora`: posições que a família pediu para não pesquisar. Elas ficam em branco, e quem viria acima delas também não entra.
 - `nomes_curtos`: um nome menor, para quando o espaço é pouco.
+- `outra_arvore`: um botão no alto que abre outra página da mesma pasta. Veja abaixo.
+
+#### Quem tem dois casais de pais
+
+Foi criado por um casal e nasceu de outro? Faça duas páginas, uma para cada família, com um botão que leva de uma para a outra.
+
+1. Copie a pasta `dados` com outro nome, como `dados-de-sangue`.
+2. Na cópia, troque os pais dessa pessoa e todos acima deles. O pai fica na posição 2N e a mãe na 2N+1. Confira os documentos e as histórias: cada lado tem as próprias provas.
+3. No `familia.json` de cada pasta, ponha em `outra_arvore` o nome do arquivo da outra página.
+4. Monte as duas na mesma pasta:
+
+```sh
+python3 ferramentas/arvore/monta.py minha-familia/arvore/dados minha-familia/arvore/fotos minha-familia/arvore/arvore.html
+python3 ferramentas/arvore/monta.py minha-familia/arvore/dados-de-sangue minha-familia/arvore/fotos minha-familia/arvore/arvore-de-sangue.html
+```
+
+Exemplo inventado: Rita Curió nasceu de Serafina Imbuia e foi criada por Bento e Joana Jatobá. Uma página sobe pelos Jatobá, a outra pelos Imbuia.
+
+Com `--sem-vivos`, o botão procura o arquivo com `-sem-vivos` no fim, como `arvore-de-sangue-sem-vivos.html`. Assim a página sem os nomes nunca leva para a que tem. Para o botão funcionar, mande os dois arquivos juntos. Antes de mostrar a alguém, pergunte à família: essa história pode ainda não ter sido contada.
+
+Ideia de [rodrigoleonessa](https://github.com/rodrigoleonessa), na [issue 68](https://github.com/jotage0410/genealogia-brasil/issues/68).
 
 ## Tamanho do arquivo
 
 As fotos vão dentro da página. Se o arquivo passar de 15 MB, o programa tenta encolher as fotos usando o que estiver instalado no computador: `sips` (no macOS), `magick` ou `convert` (ImageMagick) ou `ffmpeg`. Se nenhum deles estiver disponível, ele avisa e deixa as fotos no tamanho original. Nesse caso, encolha as fotos antes.
+
+## Salvar como imagem
+
+O botão **Salvar imagem**, na barra de baixo, guarda um PNG grande do que está na tela: o mesmo jeito de ver, o mesmo zoom, os mesmos ramos abertos. A legenda vai junto se estiver aberta. Os botões não vão. Para a árvore inteira, clique antes em **Tudo**.
+
+A imagem é feita no próprio navegador, sem internet. Os nomes de quem está vivo saem nela se estiverem à mostra. Vai mandar para alguém? Clique antes em **Esconder vivos**: o nome do arquivo ganha `sem-vivos`.
 
 ## Impressão e PDF
 

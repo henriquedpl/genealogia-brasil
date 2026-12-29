@@ -25,8 +25,12 @@ if (!paginas.length) {
   const cru = JSON.parse(fs.readFileSync(path.join(EXEMPLO, 'pessoas.json'), 'utf8')).pessoas, nomes = [];
   const junta = x => { if (x.vivo) nomes.push(x.nome); for (const k of ['irmaos', 'pares', 'filhos', 'irmaos_e_filhos']) (x[k] || []).forEach(junta); }; cru.forEach(junta);
   const fotosDir = fs.existsSync(EXEMPLO_FOTOS) ? EXEMPLO_FOTOS : path.join(tmp, 'fotos');
+  // o exemplo, mais o botão para uma segunda árvore, que é o caso com mais botões no alto
+  const dados = path.join(tmp, 'dados'), fam = path.join(dados, 'familia.json'); fs.cpSync(EXEMPLO, dados, { recursive: true });
+  fs.writeFileSync(fam, JSON.stringify({ ...JSON.parse(fs.readFileSync(fam, 'utf8')), outra_arvore: { arquivo: 'outra.html', nome: 'Família de sangue' } }));
+  for (const f of ['outra.html', 'outra-sem-vivos.html']) fs.writeFileSync(path.join(tmp, f), '<title>outra</title>');
   for (const [n, op] of [['exemplo', []], ['sem-vivos', ['--sem-vivos']]]) {
-    const f = path.join(tmp, n + '.html'); execFileSync(process.env.PYTHON || 'python3', ['-B', path.join(FERRA, 'monta.py'), EXEMPLO, fotosDir, f, ...op], { stdio: ['ignore', 'ignore', 'inherit'] });
+    const f = path.join(tmp, n + '.html'); execFileSync(process.env.PYTHON || 'python3', ['-B', path.join(FERRA, 'monta.py'), dados, fotosDir, f, ...op], { stdio: ['ignore', 'ignore', 'inherit'] });
     paginas.push(f); vivosDe[f] = nomes;
   }
 }
@@ -54,6 +58,14 @@ async function testa(b, arq, [tela, width, height]) {
   ok(!alto, 'o título encosta nos botões');
   ok(await p.evaluate(() => $$('#abas [data-aba]').filter(b => b.offsetWidth).every(b => { const r = b.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1; })), 'uma aba ficou fora da tela');
 
+  // o botão da segunda árvore, só quando a família tem uma
+  const outra = await p.evaluate(() => { const a = $('#aOutra'); return { tem: !!FAM.outra_arvore, aparece: !!a.offsetWidth, leva: a.getAttribute('href'), rotulo: a.getAttribute('aria-label') || '' }; });
+  ok(outra.tem === outra.aparece, 'o botão da outra árvore devia aparecer só quando há outra');
+  if (outra.tem) {
+    ok(outra.leva.endsWith('-sem-vivos.html') === n.sem && outra.rotulo.includes('Família'), 'o botão da outra árvore leva para o lugar errado');
+    await p.click('#aOutra'); await esp(200); ok(/outra(-sem-vivos)?\.html$/.test(p.url()), 'o botão não abriu a outra árvore'); await p.goBack(); await esp(900);
+  }
+
   // as quatro vistas: toda pessoa abre, com o nome certo
   for (const m of MODOS) {
     await p.click(`[data-modo=${m}]`); await esp(500); await foto(m); await cabe(m);
@@ -69,6 +81,12 @@ async function testa(b, arq, [tela, width, height]) {
   // todo lugar abre no mapa
   const semLugar = await p.evaluate(async l => { const r = []; for (const s of l) { vaiLugar(s); await new Promise(f => setTimeout(f, 30)); if (estado.modo !== 'mapa' || painel.hidden || !painel.innerText.includes(D.lugares.find(x => x.slug === s).nome)) r.push(s); } fechaPainel(); return r; }, n.lugares);
   ok(!semLugar.length, `lugares que não abriram: ${semLugar}`);
+
+  // a imagem para salvar: abre, é grande e tem desenho, nos quatro jeitos
+  for (const m of MODOS) {
+    const r = await p.evaluate(async m => { modo(m); await new Promise(f => setTimeout(f, 300)); try { const x = await imagem.faz(), b = await createImageBitmap(x.arquivo), c = document.createElement('canvas'); c.width = 200; c.height = 150; const g = c.getContext('2d'); g.drawImage(b, 0, 0, 200, 150); const d = g.getImageData(0, 20, 200, 130).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] + d[i + 1] + d[i + 2] < 700) n++; return { tipo: x.arquivo.type, nome: x.nome, w: b.width, n }; } catch (e) { return { erro: e.message }; } }, m);
+    ok(!r.erro && r.tipo === 'image/png' && r.nome.includes(`-${m}-`) && r.w >= width * 1.5 && r.n > 60, `${m}: a imagem para salvar saiu errada: ${JSON.stringify(r)}`);
+  }
 
   // as chaves de pistas e irmãos
   await p.evaluate(() => $('[data-modo=arvore]').click()); await esp(300);
@@ -90,6 +108,21 @@ async function testa(b, arq, [tela, width, height]) {
       ok(r, `${a}: o botão ${i} não levou a lugar nenhum`);
     }
     await p.evaluate(() => { if (visor.open) visor.close(); fechaPainel(); });
+  }
+
+  // o botão de copiar leva a história inteira, sem sobra de código, e tem saída quando o navegador não deixa copiar
+  if (n.abas.includes('historias')) {
+    const f = await p.evaluate(async () => {
+      const r = [], espera = ms => new Promise(x => setTimeout(x, ms)), velho = document.execCommand; let foi = null;
+      const area = v => Object.defineProperty(navigator, 'clipboard', { configurable: true, value: v });
+      area({ writeText: async t => { foi = t; } });
+      for (const h of HIST) { vaiHist(h.slug); for (const b of $$('#hist [data-copiar]')) { foi = null; b.click(); await espera(20); if (!foi || !foi.includes(semLinks(h.titulo)) || /\[\[|undefined|\[object/.test(foi) || !b.textContent.startsWith('Copiado')) r.push(h.slug); } }
+      const b = $('#hist [data-copiar]'); area(undefined);
+      document.execCommand = () => { foi = document.activeElement.value; return true; }; foi = null; b.click(); await espera(20); if (!foi) r.push('jeito antigo');
+      document.execCommand = () => false; b.click(); await espera(20); if (!b.textContent.startsWith('Não')) r.push('aviso de falha');
+      document.execCommand = velho; delete navigator.clipboard; return r;
+    });
+    ok(!f.length, `copiar a história para o WhatsApp falhou: ${f}`);
   }
 
   // os filtros dos documentos batem com os dados
