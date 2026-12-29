@@ -224,6 +224,20 @@ Exemplo inventado: o noivo Pedro Jatobá, "natural de Aldeia Tal, Bispado de Tre
 
 *Engana* de três jeitos. O índice automático erra muito o sobrenome alemão: se o nome não vier, procure pelo primeiro nome, ano, lugar e pais. A capela fica no livro da paróquia, que pode ter o nome de outra cidade. E o noivo nascido no Brasil costuma vir só como "natural daqui", sem a aldeia dos pais. Lido em 28/12/2026: uma página de cada livro e, em Trier, só um registro do índice, sem a imagem.
 
+### Viamão: livros da igreja de 1747 em diante, com a primeira imagem fechada
+Serve para família que passou por Viamão ou pelos Campos de Viamão antes de Porto Alegre crescer. A paróquia é Nossa Senhora da Conceição. No FamilySearch, com conta grátis, a coleção "Brasil, Rio Grande do Sul, Registros da Igreja Católica, 1738-1952" tem batismos de 1747 a 1899, casamentos de 1748 a 1777 e de 1786 a 1927, e óbitos de 1748 a 1917.
+
+1. Chegue à lista de livros da paróquia: na coleção, folheie as imagens por lugar até Viamão e Nossa Senhora da Conceição. Já está em uma imagem de lá? Toque no nome da paróquia, no alto da página.
+2. O casamento é do fim dos anos 1700? Use "Matrimônios 1786, Ago-1850, Mar". É de 1800 a 1839? Use "Matrimônios 1800, Abr-1839, Ago". O título do primeiro sugere que ele cobre tudo, mas os anos do meio estão no segundo.
+3. **Apareceu "Image Restricted" ao abrir?** Nesses dois livros, só a primeira imagem estava fechada, e sem o campo do número para pular. Entre por outra página do mesmo livro: um resultado de busca ou uma fonte que alguém já prendeu na árvore. Aberta a página, o campo "Imagem" leva ao resto do livro.
+4. Os nomes do casal estão na margem. Vá pulando de dez em dez até o ano e depois folha por folha.
+
+O que esses livros dizem: o casamento traz os pais dos noivos e a terra de cada um, e o batismo que li, dos anos 1790, traz os quatro avós.
+
+Exemplo inventado: Bento Jatobá batizou o primeiro filho em 1802. Procure o casamento no livro de 1800 e, se não estiver, no fim do livro de 1786.
+
+*Engana* de três jeitos. A busca por nome não me mostrou o casamento do livro de 1786, e ele estava lá. No casamento de viúvo, o padre pode dar o nome da mulher morta e não o dos pais. E há livros com anos repetidos: não achou em um, olhe o outro. Testado em 29/12/2026: dois casamentos achados na imagem, um em cada livro. Os livros de óbitos eu não abri. Dica de [henriquedpl](https://github.com/henriquedpl).
+
 ## Cuidados daqui
 
 - **Dois arquivos diferentes em Porto Alegre:** não confunda APERS (inventários, escrituras e cartórios) com AHRS (imigração, colônias e terras). Quase toda pesquisa no RS precisa dos dois.
