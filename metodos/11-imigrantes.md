@@ -34,6 +34,15 @@ Procure também: carteira de estrangeiro, processo de naturalização (SIAN), ha
 
 O decreto autoriza a carta, mas não prova que ela foi entregue. Também não dá idade, pais nem a data da chegada. Testado em 28/12/2026: um nome achado num decreto de 1860, com o sobrenome torto, bateu com um relatório da província de 1863. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 155](https://github.com/jotage0410/genealogia-brasil/pull/155).
 
+**O processo de naturalização pode guardar a certidão que a igreja perdeu.** O governo pedia prova de que o estrangeiro casou com brasileira. Por isso o processo pode trazer, copiados, o casamento dele e o batismo da mulher, com pais e avós. Serve quando o livro sumiu, queimou ou está com cadeado.
+1. No SIAN, busque "processo de naturalização de NOME" e abra **todos** os homônimos do mesmo ano. A mesma pessoa pode ter dois processos: o pedido e, meses depois, os documentos que faltavam. Exemplo inventado: Bento Alves tem um de 10 páginas, com testemunhas, e outro de 6, com as certidões.
+2. Olhe a ficha antes do PDF. Se ela traz o nome do pai e da mãe, há boa chance de haver certidão dentro.
+3. Clique em "Arquivo digital", abra o PDF e leia até a última folha. Anote: idade, anos de Brasil, filhos, lugar do casamento, testemunhas.
+4. Com os nomes dos avós, volte ao FamilySearch e busque o casal no texto completo. Os batismos dos irmãos podem dizer a ilha ou a freguesia que a certidão resumiu.
+5. No óbito, procure "brasileiro adotivo" (na grafia antiga, "brazileiro adoptivo"): costuma ser o estrangeiro naturalizado. O índice pode ler isso como nome de lugar.
+
+*Testado:* em 29/12/2026, em dois processos de 1857 da mesma pessoa, no Rio Grande do Sul. O segundo trazia um casamento de 1833, refeito em 1857 porque o livro se perdeu na guerra, e um batismo de 1812 com os quatro avós. *Engana:* a data dita de memória no pedido errava o ano do casamento em três. Nem todo processo tem certidão, e a freguesia de origem do estrangeiro pode não aparecer.
+
 **Carteira de estrangeiro: "20 de agosto de 1938" não é a chegada.** Na carteira de identidade para estrangeiro dos anos 1940, essa data vem impressa. É a do [Decreto 3.010](https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-3010-20-agosto-1938-348850-publicacaooriginal-1-pe.html), que regulou a entrada de estrangeiros. Para achar a chegada:
 1. Na mesma carteira, veja a linha do desembarque. Pode estar riscada ou vazia.
 2. Procure em casa a **carteira profissional** do Ministério do Trabalho e abra a página "Estrangeiros". Ela pergunta "Chegado ao Brasil em", com quem a pessoa casou e quando.
