@@ -225,6 +225,8 @@ Opcional. Sem ele, a aba Histórias não aparece.
 }
 ```
 
+O botão "Copiar para o WhatsApp" leva a história inteira como texto, com negrito e itálico do WhatsApp, o que ainda não é certo e as fontes. Os links viram texto comum e as fotos ficam de fora. Com "Esconder vivos" ligado, o texto copiado também sai sem os nomes.
+
 `quem` diz quem aparece no alto da história. `liga` diz em que fichas ela aparece.
 
 Tipos de bloco:
@@ -283,6 +285,12 @@ Ideia de [rodrigoleonessa](https://github.com/rodrigoleonessa), na [issue 68](ht
 ## Tamanho do arquivo
 
 As fotos vão dentro da página. Se o arquivo passar de 15 MB, o programa tenta encolher as fotos usando o que estiver instalado no computador: `sips` (no macOS), `magick` ou `convert` (ImageMagick) ou `ffmpeg`. Se nenhum deles estiver disponível, ele avisa e deixa as fotos no tamanho original. Nesse caso, encolha as fotos antes.
+
+## Salvar como imagem
+
+O botão **Salvar imagem**, na barra de baixo, guarda um PNG grande do que está na tela: o mesmo jeito de ver, o mesmo zoom, os mesmos ramos abertos. A legenda vai junto se estiver aberta. Os botões não vão. Para a árvore inteira, clique antes em **Tudo**.
+
+A imagem é feita no próprio navegador, sem internet. Os nomes de quem está vivo saem nela se estiverem à mostra. Vai mandar para alguém? Clique antes em **Esconder vivos**: o nome do arquivo ganha `sem-vivos`.
 
 ## Impressão e PDF
 
