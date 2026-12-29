@@ -213,6 +213,24 @@ Exemplo inventado: o batismo de Rita Curió, de 1850, diz os quatro avós. Procu
 
 *Engana* porque o índice erra o lugar e o nome: um registro da Matriz estava como se fosse de Bananeiras, na Paraíba, e há primeiro nome trocado por outro parecido. Testado em 29/12/2026: dez batismos, de 1789 a 1880, lidos na imagem. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [228](https://github.com/jotage0410/genealogia-brasil/issues/228).
 
+### Rio Grande: batismos e óbitos de 1738 a 1763, para família açoriana
+Serve para quem desceu das ilhas até 1763, quando os espanhóis tomaram a vila. Os livros da Matriz de São Pedro estão no FamilySearch, com conta grátis. O óbito diz a freguesia e a ilha; o batismo diz os avós e, às vezes, que um deles já tinha morrido.
+
+| Livro | Filme | Onde está |
+|---|---|---|
+| Batismos, 1738 a 1763 | [004016009](https://www.familysearch.org/search/film/004016009) | 653 imagens; 1761 está na 585 |
+| Óbitos, 1738 a 1763 | [004005008](https://www.familysearch.org/search/film/004005008) | começo de 1750 na 480, janeiro de 1754 na 498, dezembro de 1754 na 502, 1759 na 530; termina antes da 555 |
+| Óbitos, de 1776 em diante | o mesmo filme | 1788 está na 641 |
+| Casamentos, 1756 a 1763 | [004634173](https://www.familysearch.org/search/film/004634173) | item 3; visto só no catálogo |
+
+1. Nos batismos, prenda a busca de texto ao livro: `https://www.familysearch.org/pt/search/full-text/results?q.text=%2BSOBRENOME&q.groupName=004016009&count=100`.
+2. Nos óbitos, folheie pela data, com a tabela acima. As margens trazem o nome do morto.
+3. Leia também os padrinhos: tio e avô costumam estar ali.
+
+Exemplo inventado: o óbito de Bento Curió, de 1747, diz que ele era de Pedro Miguel, na Ilha do Faial. O batismo de uma neta, de 1758, repete o nome dele e o da mulher.
+
+*Engana* porque a busca às vezes responde "Inclua o sobrenome para evitar esta mensagem" mesmo com sobrenome, e mostra "(0)" enquanto carrega. Nenhum dos dois é zero: espere e tente de novo. Testado em 29/12/2026: um batismo de 1761 e um óbito de 1754 lidos na imagem; não há número de imagem conferido fora dos anos da tabela. Dica de [henriquedpl](https://github.com/henriquedpl).
+
 ### Três Forquilhas: livro luterano com cópia em português
 Serve para família alemã do Litoral Norte e para católico que casou com moça evangélica.
 
