@@ -251,7 +251,7 @@ Serve quando o papel do Brasil diz só a ilha, ou quando a foto do livro não ab
 
 **1. A família.** O [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/), da Universidade do Minho, juntou batismo, casamento e óbito de cada pessoa. Cobre só algumas regiões. Em 29/12/2026 achamos gente do Pico, do Faial, de São Jorge (Calheta e Velas) e de freguesias da Terceira, no concelho da Praia da Vitória, como Vila Nova. Em 27/12/2026 vieram também nomes de Guimarães, e nada em Angra e em Ponta Delgada (São Miguel).
 
-**Tem também o Sul do Brasil.** Há batismos e casamentos do século 18 de **Rio Grande, Rio Pardo, Viamão e Desterro (Florianópolis)**, às vezes já ligados à família que ficou na ilha. Esses lugares aparecem na mesma lista do campo **Local**. Procure o casal aqui e lá: se Bento Jatobá casou em Rio Pardo, a ficha dele pode trazer os pais, da ilha. A cobertura é parcial: não achar ali não quer dizer que não exista.
+**Tem também o Sul do Brasil.** Há batismos e casamentos do século 18 de **Rio Grande, Rio Pardo, Viamão e Desterro (Florianópolis)**, às vezes já ligados à família que ficou na ilha. Esses lugares aparecem na mesma lista do campo **Local**. Procure o casal aqui e lá: se Bento Jatobá casou em Rio Pardo, a ficha dele pode trazer os pais, da ilha. A cobertura é parcial: não achar ali não quer dizer que não exista. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 514](https://github.com/jotage0410/genealogia-brasil/pull/514).
 
 1. Em **Nível**, toque em **Concelho**. O nível Distrito não terminou de carregar.
 2. Em **Local**, escreva três letras e **toque no nome da lista**. A lista mostra também lugar sem nenhum dado: teste com um nome comum antes de acreditar no zero.
@@ -263,7 +263,6 @@ Cinco cuidados:
 - **Quem foi embora costuma ficar sem casamento e sem óbito.** É sinal, não prova.
 - **A idade bateu? Veja se a criança não morreu.** Os pais costumavam dar o mesmo nome ao filho seguinte. Dois irmãos chamados Bento Jatobá é aviso.
 - **Repita sem o ano.** Se o livro de batismos começa tarde, quem nasceu antes fica sem data e a busca por ano não pega. Os anos de cada livro estão no [tombo.pt](https://tombo.pt).
-
 - **A lista de filhos pode estar incompleta.** O casal certo às vezes aparece sem o filho que você procura.
 - **Nome curto trava.** Só `Ana%` ou `Francisco%` num lugar grande não respondeu. Ponha um sobrenome, o cônjuge ou o nome de um filho.
 
